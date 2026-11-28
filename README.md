@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhancing ClearInstall with Public Trend Signals
+**Latest:** Enhance ClearInstall with Public Trend Signals
 
-By integrating features from Marvisak/VIctory and erkamyaman/rust-anything, ClearInstall can improve its lockfile auditing capabilities and expand support for Rust packages. This will provide users with a more comprehensive risk assessment before installation.
+Integrate real-time dependency analysis and risk assessment tools to improve the security and reliability of npm/PyPI package installations, ensuring that binding.gyp command expansions are audited before execution. Leverage public trend signals from open-source communities to stay ahead of potential vulnerabilities and emerging threats.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
