@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhancements for ClearInstall
+**Latest:** Enhancing ClearInstall with Public Trend Signals
 
-By incorporating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help users make informed decisions before running installations by expanding npm/PyPI bindings more accurately.
+By integrating signals from Marvisak/VIctory and erkamyaman/rust-anything, ClearInstall can improve its risk assessment capabilities for Rust packages. Additionally, incorporating xcl-dev/xcl's insights will help in better handling of binding.gyp files.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
