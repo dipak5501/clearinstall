@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-11-28T11:24:16.882Z",
+  "updatedAt": "2026-11-28T14:30:30.784Z",
   "app": "ClearInstall",
   "headline": "Enhancing ClearInstall with Public Trend Signals",
-  "summary": "By integrating features from Marvisak/VIctory and erkamyaman/rust-anything, ClearInstall can improve its risk assessment capabilities for npm/PyPI packages. Additionally, incorporating insights from xcl-dev/xcl will help in better handling of binding.gyp command expansions.",
+  "summary": "By integrating features from Marvisak/VIctory and erkamyaman/rust-anything, ClearInstall can improve its lockfile auditing capabilities and expand support for Rust packages. This will provide users with a more comprehensive risk assessment before installation.",
   "actions": [
-    "[object Object]",
-    "[object Object]",
-    "[object Object]"
+    "Integrate real-time vulnerability checks similar to Marvisak/VIctory's system to ensure all dependencies are up-to-date and secure.",
+    "Add support for Rust package management, mirroring erkamyaman/rust-anything’s functionality to cover a broader range of programming languages.",
+    "Enhance the binding.gyp command expansion feature to include additional security checks specific to Rust projects."
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "Marvisak/VIctory",
       "url": "https://github.com/Marvisak/VIctory",
-      "score": 13967
+      "score": 14017
     },
     {
       "source": "github_search",
       "title": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything",
-      "score": 10980
+      "score": 11023
     },
     {
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8775
+      "score": 8784
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 6983
+      "score": 7071
     },
     {
       "source": "github_search",
       "title": "Hut-hzf/ung220z-tool",
       "url": "https://github.com/Hut-hzf/ung220z-tool",
-      "score": 5983
+      "score": 6007
     },
     {
       "source": "github_search",
       "title": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "score": 4996
+      "score": 5551
     }
   ]
 }
