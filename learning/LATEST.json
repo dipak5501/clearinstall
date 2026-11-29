@@ -1,14 +1,14 @@
 {
-  "at": "2026-11-28T23:49:05.667Z",
-  "featureId": "web-learn-2026-11-28T23",
+  "at": "2026-11-29T02:55:28.111Z",
+  "featureId": "web-learn-2026-11-29T02",
   "slug": "clearinstall",
   "idea": {
-    "headline": "Enhancing ClearInstall with Public Trend Signals",
-    "summary": "By integrating signals from Marvisak/VIctory and erkamyaman/rust-anything, ClearInstall can improve its risk assessment capabilities for Rust packages. Additionally, incorporating xcl-dev/xcl's insights will help in better handling of binding.gyp files.",
+    "headline": "Enhance ClearInstall with Rust Integration",
+    "summary": "Integrate Rust package management into ClearInstall to cover more programming languages, and improve the risk assessment for binding.gyp command expansions. Expand support for local-first lockfile systems like xcl-dev/xcl, ensuring compatibility across different development environments.",
     "actions": [
-      "[object Object]",
-      "[object Object]",
-      "[object Object]"
+      "Add Rust package handling: Implement Rust-specific checks within ClearInstall to ensure safe installation of Rust packages, including those with binding.gyp fil",
+      "Integrate xcl-dev/xcl support: Modify the ClearInstall codebase to recognize and handle local-first lockfile systems like xcl, enhancing compatibility for Rust ",
+      "Improve binding.gyp command expansion: Develop a more robust mechanism within ClearInstall to safely expand and validate binding.gyp commands during installatio"
     ]
   },
   "signals": [
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "Marvisak/VIctory",
       "url": "https://github.com/Marvisak/VIctory",
-      "score": 14165
+      "score": 14176
     },
     {
       "source": "github_search",
       "title": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything",
-      "score": 11141
+      "score": 11171
     },
     {
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8808
+      "score": 8810
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 7300
+      "score": 7346
     },
     {
       "source": "github_search",
       "title": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "score": 6858
-    },
-    {
-      "source": "github_search",
-      "title": "Hut-hzf/ung220z-tool",
-      "url": "https://github.com/Hut-hzf/ung220z-tool",
-      "score": 6046
+      "score": 7139
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 4695
+      "score": 4712
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4599
+      "score": 4630
     },
     {
       "source": "github_search",
       "title": "fxceless/victory-fork",
       "url": "https://github.com/fxceless/victory-fork",
-      "score": 3382
+      "score": 3386
     },
     {
       "source": "github_search",
       "title": "ProjectLeonida/mandy",
       "url": "https://github.com/ProjectLeonida/mandy",
-      "score": 3258
+      "score": 3292
     },
     {
       "source": "github_search",
       "title": "RMvdesi/obsidian-prism",
       "url": "https://github.com/RMvdesi/obsidian-prism",
-      "score": 3186
+      "score": 3193
+    },
+    {
+      "source": "github_search",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 3041
     },
     {
       "source": "github_search",
       "title": "iamajmeena/neonclipping",
       "url": "https://github.com/iamajmeena/neonclipping",
-      "score": 3019
+      "score": 3025
     }
   ]
 }

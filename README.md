@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhancing ClearInstall with Public Trend Signals
+**Latest:** Enhance ClearInstall with Rust Integration
 
-By integrating signals from Marvisak/VIctory and erkamyaman/rust-anything, ClearInstall can improve its risk assessment capabilities for Rust packages. Additionally, incorporating xcl-dev/xcl's insights will help in better handling of binding.gyp files.
+Integrate Rust package management into ClearInstall to cover more programming languages, and improve the risk assessment for binding.gyp command expansions. Expand support for local-first lockfile systems like xcl-dev/xcl, ensuring compatibility across different development environments.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
