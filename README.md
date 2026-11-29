@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Public Trend Signals
+**Latest:** Enhancing ClearInstall with Public Trend Signals
 
-Integrate real-time dependency analysis and security checks to improve the accuracy of risk detection in npm/PyPI packages. Add support for Rust and other emerging languages, ensuring comprehensive coverage. Implement a user-friendly interface that visualizes potential risks during installation, making it easier for developers to manage dependencies.
+By integrating features from popular projects like rust-anything and fast-anything, ClearInstall can improve its performance and security. Additionally, incorporating real-time dependency tracking will help users stay informed about potential risks in their local-first installations.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
