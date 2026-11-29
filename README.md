@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhancing ClearInstall with Public Trend Signals
+**Latest:** Enhance ClearInstall with Public Trend Signals
 
-By integrating features from popular projects like rust-anything and fast-anything, ClearInstall can improve its performance and security. Additionally, incorporating real-time dependency tracking will help users stay informed about potential risks in their local-first installations.
+By integrating features from Marvisak/VIctory and erkamyaman/rust-anything, ClearInstall can improve its lockfile management and risk assessment capabilities. This will ensure a safer and more secure installation process for users.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
