@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Rust Integration
+**Latest:** Enhance ClearInstall with Public Trend Signals
 
-Integrate Rust package management into ClearInstall to cover more programming languages, and improve the risk assessment for binding.gyp command expansions. Expand support for local-first lockfile systems like xcl-dev/xcl, ensuring compatibility across different development environments.
+Integrate real-time dependency analysis and security checks to improve the accuracy of risk assessment. Incorporate user feedback mechanisms for better customization options. Implement a more intuitive interface for easier navigation.
 
 See `learning/LATEST.json` and `public/insights.json`.
 

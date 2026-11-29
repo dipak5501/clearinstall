@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-11-29T02:55:28.111Z",
+  "updatedAt": "2026-11-29T06:01:40.389Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Rust Integration",
-  "summary": "Integrate Rust package management into ClearInstall to cover more programming languages, and improve the risk assessment for binding.gyp command expansions. Expand support for local-first lockfile systems like xcl-dev/xcl, ensuring compatibility across different development environments.",
+  "headline": "Enhance ClearInstall with Public Trend Signals",
+  "summary": "Integrate real-time dependency analysis and security checks to improve the accuracy of risk assessment. Incorporate user feedback mechanisms for better customization options. Implement a more intuitive interface for easier navigation.",
   "actions": [
-    "Add Rust package handling: Implement Rust-specific checks within ClearInstall to ensure safe installation of Rust packages, including those with binding.gyp fil",
-    "Integrate xcl-dev/xcl support: Modify the ClearInstall codebase to recognize and handle local-first lockfile systems like xcl, enhancing compatibility for Rust ",
-    "Improve binding.gyp command expansion: Develop a more robust mechanism within ClearInstall to safely expand and validate binding.gyp commands during installatio"
+    "[object Object]",
+    "[object Object]",
+    "[object Object]"
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "Marvisak/VIctory",
       "url": "https://github.com/Marvisak/VIctory",
-      "score": 14176
+      "score": 14202
     },
     {
       "source": "github_search",
       "title": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything",
-      "score": 11171
+      "score": 11215
     },
     {
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8810
-    },
-    {
-      "source": "github_search",
-      "title": "4lwayz/portwatch-vi",
-      "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 7346
+      "score": 8815
     },
     {
       "source": "github_search",
       "title": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "score": 7139
+      "score": 7389
+    },
+    {
+      "source": "github_search",
+      "title": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "score": 7375
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 4712
+      "score": 4739
     }
   ]
 }
