@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Public Trend Signals
 
-Integrate real-time dependency analysis and security checks to improve the accuracy of risk assessment. Incorporate user feedback mechanisms for better customization options. Implement a more intuitive interface for easier navigation.
+Integrate real-time dependency analysis and security checks to improve the accuracy of risk detection in npm/PyPI packages. Add support for Rust and other emerging languages, ensuring comprehensive coverage. Implement a user-friendly interface that visualizes potential risks during installation, making it easier for developers to manage dependencies.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
