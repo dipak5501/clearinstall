@@ -5445,3 +5445,21 @@ Signals:
 - xcl-dev/xcl
 - trustno1-coder/VIctory-NVIDIA
 - 4lwayz/portwatch-vi
+
+## 2026-11-29 — web-learn-2026-11-29T21
+
+Enhance ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm and PyPI packages. This will ensure a safer installation process by addressing potential vulnerabilities early on.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- Marvisak/VIctory
+- erkamyaman/rust-anything
+- trustno1-coder/VIctory-NVIDIA
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi

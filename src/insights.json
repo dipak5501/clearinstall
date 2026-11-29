@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-11-29T18:27:14.260Z",
+  "updatedAt": "2026-11-29T21:33:25.635Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Real-Time Dependency Analysis",
-  "summary": "Integrate real-time dependency analysis to detect potential security risks and outdated packages. Implement a user-friendly interface for binding.gyp command expansion. Add support for additional package managers like Cargo, enhancing cross-platform compatibility.",
+  "headline": "Enhance ClearInstall with Public Trend Signals",
+  "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm and PyPI packages. This will ensure a safer installation process by addressing potential vulnerabilities early on.",
   "actions": [
-    "Implement real-time dependency analysis using public trend signals to identify potential security vulnerabilities before installation.",
-    "Create a dedicated section in the ClearInstall UI for displaying and explaining binding.gyp command expansions, making it easier for users to understand and man",
-    "Expand support for Cargo and other package managers to ensure compatibility with Rust projects and provide comprehensive risk assessments across different ecosy"
+    "[object Object]",
+    "[object Object]",
+    "[object Object]"
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "Marvisak/VIctory",
       "url": "https://github.com/Marvisak/VIctory",
-      "score": 14332
+      "score": 14370
     },
     {
       "source": "github_search",
       "title": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything",
-      "score": 11469
-    },
-    {
-      "source": "github_search",
-      "title": "xcl-dev/xcl",
-      "url": "https://github.com/xcl-dev/xcl",
-      "score": 8854
+      "score": 11528
     },
     {
       "source": "github_search",
       "title": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "score": 8767
+      "score": 9127
+    },
+    {
+      "source": "github_search",
+      "title": "xcl-dev/xcl",
+      "url": "https://github.com/xcl-dev/xcl",
+      "score": 8866
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 7571
+      "score": 7628
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 4860
+      "score": 4880
     }
   ]
 }
