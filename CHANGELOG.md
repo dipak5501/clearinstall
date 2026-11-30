@@ -5571,3 +5571,21 @@ Signals:
 - xcl-dev/xcl
 - 4lwayz/portwatch-vi
 - EL4CTEO/fast-anything
+
+## 2026-11-30 — web-learn-2026-11-30T19
+
+Enhance ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can improve its lockfile analysis and install-surface auditing to better detect potential risks associated with npm/PyPI packages, including command expansion in binding.gyp files. This will help users make informed decisions before running installations.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- Marvisak/VIctory
+- trustno1-coder/VIctory-NVIDIA
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- EL4CTEO/fast-anything

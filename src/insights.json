@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-30T16:12:06.843Z",
+  "updatedAt": "2026-11-30T19:18:52.146Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Real-Time Dependency Risk Alerts",
-  "summary": "Integrate real-time dependency risk alerts, expand support for additional package managers, and incorporate user feedback mechanisms to improve ClearInstall’s effectiveness in identifying potential risks during local-first installations.",
+  "headline": "Enhance ClearInstall with Public Trend Signals",
+  "summary": "By integrating public trend signals, ClearInstall can improve its lockfile analysis and install-surface auditing to better detect potential risks associated with npm/PyPI packages, including command expansion in binding.gyp files. This will help users make informed decisions before running installations.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "Marvisak/VIctory",
       "url": "https://github.com/Marvisak/VIctory",
-      "score": 14552
+      "score": 14573
     },
     {
       "source": "github_search",
       "title": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "score": 10479
+      "score": 10674
     },
     {
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8907
+      "score": 8909
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 7857
+      "score": 7891
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5065
+      "score": 5090
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4840
+      "score": 4846
     }
   ]
 }
