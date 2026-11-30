@@ -1,10 +1,10 @@
 {
-  "at": "2026-11-30T19:18:52.146Z",
-  "featureId": "web-learn-2026-11-30T19",
+  "at": "2026-11-30T22:25:33.346Z",
+  "featureId": "web-learn-2026-11-30T22",
   "slug": "clearinstall",
   "idea": {
     "headline": "Enhance ClearInstall with Public Trend Signals",
-    "summary": "By integrating public trend signals, ClearInstall can improve its lockfile analysis and install-surface auditing to better detect potential risks associated with npm/PyPI packages, including command expansion in binding.gyp files. This will help users make informed decisions before running installations.",
+    "summary": "Integrate real-time vulnerability alerts and dependency analysis to improve the security of npm and PyPI packages. Implement a user-friendly interface for monitoring binding.gyp command expansions, ensuring safe installation processes.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "Marvisak/VIctory",
       "url": "https://github.com/Marvisak/VIctory",
-      "score": 14573
+      "score": 14594
     },
     {
       "source": "github_search",
       "title": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "score": 10674
+      "score": 10812
     },
     {
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8909
+      "score": 8920
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 7891
+      "score": 7916
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5090
+      "score": 5101
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4846
+      "score": 4855
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 4098
+      "score": 4167
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 4071
+      "score": 4091
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 3979
+      "score": 4003
     },
     {
       "source": "github_search",
       "title": "ProjectLeonida/mandy",
       "url": "https://github.com/ProjectLeonida/mandy",
-      "score": 3703
+      "score": 3781
     },
     {
       "source": "github_search",
       "title": "RMvdesi/obsidian-prism",
       "url": "https://github.com/RMvdesi/obsidian-prism",
-      "score": 3535
+      "score": 3538
     },
     {
       "source": "github_search",
       "title": "fxceless/victory-fork",
       "url": "https://github.com/fxceless/victory-fork",
-      "score": 3398
+      "score": 3397
     }
   ]
 }
