@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Real-Time Dependency Risk Analysis
+**Latest:** Enhancing ClearInstall with Public Trend Signals
 
-Integrate real-time dependency risk analysis and binding.gyp command validation to improve ClearInstall's pre-install checks, ensuring safer local-first installations. Leverage machine learning models for predictive insights into potential vulnerabilities.
+By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help users make informed decisions about package installations before running them locally.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
