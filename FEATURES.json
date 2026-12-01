@@ -1,7 +1,5 @@
 {
   "shipped": [
-    "web-learn-2026-11-26T06",
-    "web-learn-2026-11-26T09",
     "web-learn-2026-11-26T12",
     "web-learn-2026-11-26T15",
     "web-learn-2026-11-26T18",
@@ -39,6 +37,8 @@
     "web-learn-2026-11-30T22",
     "web-learn-2026-12-01T01",
     "requirements-txt-v1",
-    "web-learn-2026-12-01T04"
+    "web-learn-2026-12-01T04",
+    "ignore-scripts-hint-v1",
+    "web-learn-2026-12-01T07"
   ]
 }
