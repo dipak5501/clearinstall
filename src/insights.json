@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-01T01:32:21.128Z",
+  "updatedAt": "2026-12-01T04:38:57.729Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Trend Signals",
-  "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI package installations. This will help users avoid potential security vulnerabilities and binding.gyp command issues before running the install process.",
+  "headline": "Enhance ClearInstall with Public Trend Signals",
+  "summary": "By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help users make informed decisions before running installs by identifying potential risks associated with package dependencies and command expansions.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "Marvisak/VIctory",
       "url": "https://github.com/Marvisak/VIctory",
-      "score": 14615
+      "score": 14625
     },
     {
       "source": "github_search",
       "title": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "score": 10919
+      "score": 11011
     },
     {
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8933
+      "score": 8940
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 7936
+      "score": 7955
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5121
+      "score": 5150
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4866
+      "score": 4875
     }
   ]
 }
