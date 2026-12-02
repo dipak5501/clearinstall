@@ -5841,3 +5841,21 @@ Signals:
 - EL4CTEO/fast-anything
 - QuixiAI/nvdriver
 - AFK-surf/xnulinux
+
+## 2026-12-02 — web-learn-2026-12-02T17
+
+Enhance ClearInstall with Trend Signals
+
+Utilize public trend signals to improve ClearInstall's risk assessment capabilities, particularly in detecting and mitigating npm/PyPI install-time risks associated with binding.gyp command expansion. Integrate real-time dependency monitoring and enhance the user interface for better visibility and usability.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- EL4CTEO/fast-anything
+- QuixiAI/nvdriver
+- ProjectLeonida/mandy
