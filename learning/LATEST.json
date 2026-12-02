@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-02T02:26:31.980Z",
-  "featureId": "web-learn-2026-12-02T02",
+  "at": "2026-12-02T05:32:49.418Z",
+  "featureId": "web-learn-2026-12-02T05",
   "slug": "clearinstall",
   "idea": {
-    "headline": "Enhance ClearInstall with Public Trend Signals",
-    "summary": "By integrating real-time dependency tracking and risk assessment, ClearInstall can provide users with more accurate and up-to-date information on potential installation risks. This will help developers make informed decisions before running installs, ensuring a safer development environment.",
+    "headline": "Enhance ClearInstall with Real-Time Dependency Risk Alerts",
+    "summary": "Integrate public trend signals to provide real-time alerts for potential security risks in dependencies, improve user experience by automating binding.gyp command checks, and add support for additional package managers like Go.",
     "actions": [
-      "Integrate Dependency Tracking: Implement an API to fetch the latest status of dependencies from public repositories like npm or PyPI, including any known vulner",
-      "Risk Assessment Dashboard: Develop a dashboard that displays real-time risk assessments for each dependency, highlighting potential risks such as outdated versi",
-      "Real-Time Signal Integration: Incorporate signals from relevant projects (e.g., xcl-dev/xcl) to provide context-specific warnings or advisories based on public "
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
     ]
   },
   "signals": [
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8966
+      "score": 8974
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8084
+      "score": 8098
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5332
+      "score": 5341
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4944
-    },
-    {
-      "source": "github_search",
-      "title": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 4600
+      "score": 4950
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 4587
+      "score": 4654
     },
     {
       "source": "github_search",
-      "title": "Reukix/Reloc",
-      "url": "https://github.com/Reukix/Reloc",
-      "score": 4502
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 4627
     },
     {
       "source": "github_search",
       "title": "ProjectLeonida/mandy",
       "url": "https://github.com/ProjectLeonida/mandy",
-      "score": 4501
+      "score": 4608
+    },
+    {
+      "source": "github_search",
+      "title": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 4530
     },
     {
       "source": "github_search",
       "title": "QuixiAI/nvdriver",
       "url": "https://github.com/QuixiAI/nvdriver",
-      "score": 4246
+      "score": 4461
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 3706
+      "score": 3776
     },
     {
       "source": "github_search",
       "title": "DeadInternetStudios/100x-engineer-skill",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "score": 3287
+      "score": 3344
     },
     {
       "source": "github_search",
       "title": "iamajmeena/neonclipping",
       "url": "https://github.com/iamajmeena/neonclipping",
-      "score": 3193
+      "score": 3195
     }
   ]
 }

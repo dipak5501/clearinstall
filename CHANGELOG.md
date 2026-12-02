@@ -5769,3 +5769,21 @@ Signals:
 - EL4CTEO/fast-anything
 - AFK-surf/xnulinux
 - alesha-pro/llm.asm
+
+## 2026-12-02 — web-learn-2026-12-02T05
+
+Enhance ClearInstall with Real-Time Dependency Risk Alerts
+
+Integrate public trend signals to provide real-time alerts for potential security risks in dependencies, improve user experience by automating binding.gyp command checks, and add support for additional package managers like Go.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- EL4CTEO/fast-anything
+- AFK-surf/xnulinux
+- nexu-io/opengame
