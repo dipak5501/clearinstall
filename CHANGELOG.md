@@ -5805,3 +5805,21 @@ Signals:
 - EL4CTEO/fast-anything
 - AFK-surf/xnulinux
 - nexu-io/opengame
+
+## 2026-12-02 — web-learn-2026-12-02T11
+
+Enhance ClearInstall with Public Trend Signals
+
+Integrate real-time dependency analysis and security checks to improve the visibility of npm/PyPI package risks. Incorporate binding.gyp command expansion detection for enhanced local-first lockfile auditing, ensuring safer installations.
+
+Suggested actions:
+- Implement a dynamic dependency analysis feature that uses public trend signals like those from xcl-dev/xcl to detect potential vulnerabilities and security issu
+- Add support for binding.gyp command expansion detection, which will help users identify and mitigate risks associated with native modules during the install-sur
+- Integrate real-time updates from repositories such as 4lwayz/portwatch-vi to continuously monitor and alert users about any new or updated security advisories r
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- EL4CTEO/fast-anything
+- AFK-surf/xnulinux
+- QuixiAI/nvdriver
