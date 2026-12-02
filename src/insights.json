@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-02T05:32:49.418Z",
+  "updatedAt": "2026-12-02T08:39:24.941Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Real-Time Dependency Risk Alerts",
-  "summary": "Integrate public trend signals to provide real-time alerts for potential security risks in dependencies, improve user experience by automating binding.gyp command checks, and add support for additional package managers like Go.",
+  "headline": "Enhance ClearInstall with Real-Time Dependency Risk Analysis",
+  "summary": "Integrate public trend signals into ClearInstall to provide real-time dependency risk analysis, improve binding.gyp command handling, and enhance user interface for better visibility of installation risks.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8974
+      "score": 8982
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8098
+      "score": 8107
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5341
+      "score": 5379
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4950
+      "score": 4957
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 4654
+      "score": 4730
     },
     {
       "source": "github_search",
-      "title": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 4627
+      "title": "ProjectLeonida/mandy",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "score": 4718
     }
   ]
 }

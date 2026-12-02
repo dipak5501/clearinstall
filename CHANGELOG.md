@@ -5787,3 +5787,21 @@ Signals:
 - EL4CTEO/fast-anything
 - AFK-surf/xnulinux
 - nexu-io/opengame
+
+## 2026-12-02 — web-learn-2026-12-02T08
+
+Enhance ClearInstall with Real-Time Dependency Risk Analysis
+
+Integrate public trend signals into ClearInstall to provide real-time dependency risk analysis, improve binding.gyp command handling, and enhance user interface for better visibility of installation risks.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- EL4CTEO/fast-anything
+- AFK-surf/xnulinux
+- nexu-io/opengame
