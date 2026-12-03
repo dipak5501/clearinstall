@@ -5949,3 +5949,21 @@ Signals:
 - QuixiAI/nvdriver
 - EL4CTEO/fast-anything
 - AFK-surf/xnulinux
+
+## 2026-12-03 — web-learn-2026-12-03T14
+
+Enhance ClearInstall with Public Trend Signals
+
+By integrating features from popular projects, ClearInstall can improve its security and user experience. This includes real-time dependency tracking, enhanced binding.gyp command validation, and improved lockfile management.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- QuixiAI/nvdriver
+- EL4CTEO/fast-anything
+- alesha-pro/llm.asm

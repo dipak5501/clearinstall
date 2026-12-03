@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Public Trend Signals
 
-By integrating signals from xcl-dev/xcl and 4lwayz/portwatch-vi, ClearInstall can improve its risk assessment capabilities for npm/PyPI packages. Additionally, incorporating insights from QuixiAI/nvdriver will help in understanding potential binding.gyp command issues.
+By integrating features from popular projects, ClearInstall can improve its security and user experience. This includes real-time dependency tracking, enhanced binding.gyp command validation, and improved lockfile management.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
