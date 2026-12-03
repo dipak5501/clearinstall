@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-03T01:33:35.142Z",
+  "featureId": "web-learn-2026-12-03T01",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Risk Detection and Security Features",
+    "summary": "Integrate real-time security checks, dependency graph visualization, and binding.gyp command validation to improve ClearInstall’s risk assessment capabilities before installations.",
+    "actions": [
+      "Implement a real-time security check feature that uses public trend signals like those from xcl-dev/xcl and ProjectLeonida/mandy to detect potential vulnerabili",
+      "Add dependency graph visualization tools, inspired by the functionality seen in EL4CTEO/fast-anything, to help users understand the impact of each package on th",
+      "Develop a binding.gyp command validation module that ensures safe execution, similar to the approach taken by ProjectLeonida/mandy, to prevent malicious code in"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "xcl-dev/xcl",
+      "url": "https://github.com/xcl-dev/xcl",
+      "score": 9055
+    },
+    {
+      "source": "github_search",
+      "title": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "score": 8182
+    },
+    {
+      "source": "github_search",
+      "title": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "score": 5673
+    },
+    {
+      "source": "github_search",
+      "title": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "score": 5556
+    },
+    {
+      "source": "github_search",
+      "title": "ProjectLeonida/mandy",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "score": 5203
+    },
+    {
+      "source": "github_search",
+      "title": "AFK-surf/xnulinux",
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "score": 5177
+    },
+    {
+      "source": "github_search",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 5010
+    },
+    {
+      "source": "github_search",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 4945
+    },
+    {
+      "source": "github_search",
+      "title": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 4639
+    },
+    {
+      "source": "github_search",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "score": 4109
+    },
+    {
+      "source": "github_search",
+      "title": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "score": 3643
+    },
+    {
+      "source": "github_search",
+      "title": "readmet3xt-lab/foxhound",
+      "url": "https://github.com/readmet3xt-lab/foxhound",
+      "score": 3262
+    }
+  ]
+}
