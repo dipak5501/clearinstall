@@ -6075,3 +6075,21 @@ Signals:
 - wrong-nebula/forma
 - EL4CTEO/fast-anything
 - alesha-pro/llm.asm
+
+## 2026-12-04 — web-learn-2026-12-04T11
+
+Enhancing ClearInstall with Public Trend Signals
+
+By integrating real-time risk assessment tools and enhancing the audit process, ClearInstall can offer a more comprehensive solution for local-first development environments. This will help developers identify potential security vulnerabilities early in the installation process.
+
+Suggested actions:
+- Integrate portwatch-vi to monitor network ports during the install-surface audit, ensuring no unexpected connections are made during package installations.
+- Use forma from wrong-nebula to automatically check for known vulnerabilities and exploits related to npm/PyPI packages before they are installed, providing real
+- Implement a binding.gyp command expansion feature similar to nvdriver/nvdriver to ensure that all dependencies are correctly resolved and that there are no hidd
+
+Signals:
+- 4lwayz/portwatch-vi
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- EL4CTEO/fast-anything
+- alesha-pro/llm.asm
