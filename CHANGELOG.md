@@ -6129,3 +6129,21 @@ Signals:
 - US banks are sharing Social Security numbers with advertising giants Reddit, X
 - Richest 0.01% of Americans now hold their largest share of wealth in US history
 - Avoiding embarrassment is getting expensive
+
+## 2026-12-04 — web-learn-2026-12-04T21
+
+Enhance ClearInstall with Real-Time Dependency Risk Alerts
+
+Integrate real-time dependency risk alerts and binding.gyp command expansion visibility to ensure secure local-first installations. Improve user experience by providing actionable insights before running installs.
+
+Suggested actions:
+- Implement a feature that scans for known vulnerabilities in npm/PyPI packages using public trend signals like '4lwayz/portwatch-vi' and 'wrong-nebula/forma'.
+- Add support for binding.gyp command expansion checks to prevent potential security risks associated with native modules.
+- Develop an interactive install-surface auditor that displays real-time risk assessments, helping users make informed decisions about their installations.
+
+Signals:
+- 4lwayz/portwatch-vi
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- EL4CTEO/fast-anything
+- alesha-pro/llm.asm

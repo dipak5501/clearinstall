@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-04T21:11:16.557Z",
+  "featureId": "web-learn-2026-12-04T21",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Real-Time Dependency Risk Alerts",
+    "summary": "Integrate real-time dependency risk alerts and binding.gyp command expansion visibility to ensure secure local-first installations. Improve user experience by providing actionable insights before running installs.",
+    "actions": [
+      "Implement a feature that scans for known vulnerabilities in npm/PyPI packages using public trend signals like '4lwayz/portwatch-vi' and 'wrong-nebula/forma'.",
+      "Add support for binding.gyp command expansion checks to prevent potential security risks associated with native modules.",
+      "Develop an interactive install-surface auditor that displays real-time risk assessments, helping users make informed decisions about their installations."
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "score": 8442
+    },
+    {
+      "source": "github_search",
+      "title": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "score": 7512
+    },
+    {
+      "source": "github_search",
+      "title": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "score": 6630
+    },
+    {
+      "source": "github_search",
+      "title": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "score": 6430
+    },
+    {
+      "source": "github_search",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 5814
+    },
+    {
+      "source": "github_search",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 5447
+    },
+    {
+      "source": "github_search",
+      "title": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 4840
+    },
+    {
+      "source": "github_search",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "score": 4535
+    },
+    {
+      "source": "github_search",
+      "title": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "score": 4248
+    },
+    {
+      "source": "github_search",
+      "title": "readmet3xt-lab/foxhound",
+      "url": "https://github.com/readmet3xt-lab/foxhound",
+      "score": 3461
+    },
+    {
+      "source": "github_search",
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 3107
+    },
+    {
+      "source": "github_search",
+      "title": "xikhar/papercraft",
+      "url": "https://github.com/xikhar/papercraft",
+      "score": 2898
+    }
+  ]
+}

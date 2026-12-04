@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-04T18:05:33.490Z",
+  "updatedAt": "2026-12-04T21:11:16.557Z",
   "app": "ClearInstall",
-  "headline": "Enhancing ClearInstall Security and Efficiency",
-  "summary": "With the rise of HTTPS safety measures, AI advancements, and concerns over data privacy, it's crucial to update ClearInstall for safer connections and enhanced security. This will ensure users are protected against potential vulnerabilities while maintaining a user-friendly experience.",
+  "headline": "Enhance ClearInstall with Real-Time Dependency Risk Alerts",
+  "summary": "Integrate real-time dependency risk alerts and binding.gyp command expansion visibility to ensure secure local-first installations. Improve user experience by providing actionable insights before running installs.",
   "actions": [
-    "Implement automatic HTTPS connection checks for all package sources to ensure secure downloads.",
-    "Integrate real-time AI risk assessments during the install process, identifying potential threats like binding.gyp command expansion proactively.",
-    "Add data privacy features that prevent sensitive information from being shared with third parties, ensuring user trust and compliance."
+    "Implement a feature that scans for known vulnerabilities in npm/PyPI packages using public trend signals like '4lwayz/portwatch-vi' and 'wrong-nebula/forma'.",
+    "Add support for binding.gyp command expansion checks to prevent potential security risks associated with native modules.",
+    "Develop an interactive install-surface auditor that displays real-time risk assessments, helping users make informed decisions about their installations."
   ],
   "signals": [
     {
-      "source": "hackernews",
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "score": 447
+      "source": "github_search",
+      "title": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "score": 8442
     },
     {
-      "source": "hackernews",
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "score": 411
+      "source": "github_search",
+      "title": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "score": 7512
     },
     {
-      "source": "hackernews",
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-      "score": 404
+      "source": "github_search",
+      "title": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "score": 6630
     },
     {
-      "source": "hackernews",
-      "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
-      "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
-      "score": 363
+      "source": "github_search",
+      "title": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "score": 6430
     },
     {
-      "source": "hackernews",
-      "title": "Avoiding embarrassment is getting expensive",
-      "url": "https://tornikeo.com/avoiding-embarrassment/",
-      "score": 341
+      "source": "github_search",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 5814
     },
     {
-      "source": "hackernews",
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "score": 297
+      "source": "github_search",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 5447
     }
   ]
 }
