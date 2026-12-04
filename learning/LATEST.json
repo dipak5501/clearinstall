@@ -1,88 +1,88 @@
 {
-  "at": "2026-12-04T11:52:02.905Z",
-  "featureId": "web-learn-2026-12-04T11",
+  "at": "2026-12-04T14:59:27.349Z",
+  "featureId": "web-learn-2026-12-04T14",
   "slug": "clearinstall",
   "idea": {
-    "headline": "Enhancing ClearInstall with Public Trend Signals",
-    "summary": "By integrating real-time risk assessment tools and enhancing the audit process, ClearInstall can offer a more comprehensive solution for local-first development environments. This will help developers identify potential security vulnerabilities early in the installation process.",
+    "headline": "Enhance ClearInstall with Quantum-Safe Algorithms",
+    "summary": "By integrating post-quantum cryptographic algorithms, ClearInstall can ensure secure and future-proof package installations. This will protect users from potential vulnerabilities in the face of quantum computing threats while maintaining its local-first approach.",
     "actions": [
-      "Integrate portwatch-vi to monitor network ports during the install-surface audit, ensuring no unexpected connections are made during package installations.",
-      "Use forma from wrong-nebula to automatically check for known vulnerabilities and exploits related to npm/PyPI packages before they are installed, providing real",
-      "Implement a binding.gyp command expansion feature similar to nvdriver/nvdriver to ensure that all dependencies are correctly resolved and that there are no hidd"
+      "Integrate Cloudflare's post-quantum cryptography solutions to secure network communications during install processes.",
+      "Implement Rex for enhanced security checks, ensuring that all dependencies are safe and up-to-date before installation.",
+      "Update the audit process to include post-quantum key exchange methods, such as those introduced in Tailscale v1.106, to protect against advanced cryptographic a"
     ]
   },
   "signals": [
     {
-      "source": "github_search",
-      "title": "4lwayz/portwatch-vi",
-      "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8399
+      "source": "hackernews",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "score": 965
     },
     {
-      "source": "github_search",
-      "title": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
-      "score": 6577
+      "source": "hackernews",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "score": 883
     },
     {
-      "source": "github_search",
-      "title": "nvdriver/nvdriver",
-      "url": "https://github.com/nvdriver/nvdriver",
-      "score": 6488
+      "source": "hackernews",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "score": 834
     },
     {
-      "source": "github_search",
-      "title": "EL4CTEO/fast-anything",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 6228
+      "source": "hackernews",
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "score": 739
     },
     {
-      "source": "github_search",
-      "title": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 5684
+      "source": "hackernews",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "score": 722
     },
     {
-      "source": "github_search",
-      "title": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "score": 5373
+      "source": "hackernews",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "score": 537
     },
     {
-      "source": "github_search",
-      "title": "Reukix/Reloc",
-      "url": "https://github.com/Reukix/Reloc",
-      "score": 4811
+      "source": "hackernews",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "score": 473
     },
     {
-      "source": "github_search",
-      "title": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4459
+      "source": "hackernews",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "score": 386
     },
     {
-      "source": "github_search",
-      "title": "DeadInternetStudios/100x-engineer-skill",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "score": 4147
+      "source": "hackernews",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "score": 369
     },
     {
-      "source": "github_search",
-      "title": "readmet3xt-lab/foxhound",
-      "url": "https://github.com/readmet3xt-lab/foxhound",
-      "score": 3442
+      "source": "hackernews",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "score": 285
     },
     {
-      "source": "github_search",
-      "title": "xikhar/papercraft",
-      "url": "https://github.com/xikhar/papercraft",
-      "score": 2854
+      "source": "hackernews",
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "score": 250
     },
     {
-      "source": "github_search",
-      "title": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "score": 2726
+      "source": "hackernews",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "score": 233
     }
   ]
 }

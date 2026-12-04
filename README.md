@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhancing ClearInstall with Public Trend Signals
+**Latest:** Enhance ClearInstall with Quantum-Safe Algorithms
 
-By integrating real-time risk assessment tools and enhancing the audit process, ClearInstall can offer a more comprehensive solution for local-first development environments. This will help developers identify potential security vulnerabilities early in the installation process.
+By integrating post-quantum cryptographic algorithms, ClearInstall can ensure secure and future-proof package installations. This will protect users from potential vulnerabilities in the face of quantum computing threats while maintaining its local-first approach.
 
 See `learning/LATEST.json` and `public/insights.json`.
 

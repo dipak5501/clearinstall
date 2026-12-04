@@ -6093,3 +6093,21 @@ Signals:
 - nvdriver/nvdriver
 - EL4CTEO/fast-anything
 - alesha-pro/llm.asm
+
+## 2026-12-04 — web-learn-2026-12-04T14
+
+Enhance ClearInstall with Quantum-Safe Algorithms
+
+By integrating post-quantum cryptographic algorithms, ClearInstall can ensure secure and future-proof package installations. This will protect users from potential vulnerabilities in the face of quantum computing threats while maintaining its local-first approach.
+
+Suggested actions:
+- Integrate Cloudflare's post-quantum cryptography solutions to secure network communications during install processes.
+- Implement Rex for enhanced security checks, ensuring that all dependencies are safe and up-to-date before installation.
+- Update the audit process to include post-quantum key exchange methods, such as those introduced in Tailscale v1.106, to protect against advanced cryptographic a
+
+Signals:
+- Rex is now available to everyone
+- Cloudflare will be fully post-quantum in 2027
+- Qwen4-35B-A3B
+- How far behind are open-weight models?
+- I quit big tech to build with AI
