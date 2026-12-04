@@ -6021,3 +6021,21 @@ Signals:
 - EL4CTEO/fast-anything
 - alesha-pro/llm.asm
 - AFK-surf/xnulinux
+
+## 2026-12-04 — web-learn-2026-12-04T02
+
+Enhance ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help developers make informed decisions before running installations, ensuring a safer development environment.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- 4lwayz/portwatch-vi
+- nvdriver/nvdriver
+- EL4CTEO/fast-anything
+- alesha-pro/llm.asm
+- wrong-nebula/forma

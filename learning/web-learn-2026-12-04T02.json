@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-04T02:30:52.670Z",
+  "featureId": "web-learn-2026-12-04T02",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Public Trend Signals",
+    "summary": "By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help developers make informed decisions before running installations, ensuring a safer development environment.",
+    "actions": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "score": 8364
+    },
+    {
+      "source": "github_search",
+      "title": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "score": 6352
+    },
+    {
+      "source": "github_search",
+      "title": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "score": 5893
+    },
+    {
+      "source": "github_search",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 5567
+    },
+    {
+      "source": "github_search",
+      "title": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "score": 5340
+    },
+    {
+      "source": "github_search",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 5229
+    },
+    {
+      "source": "github_search",
+      "title": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 4746
+    },
+    {
+      "source": "github_search",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "score": 4391
+    },
+    {
+      "source": "github_search",
+      "title": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "score": 4015
+    },
+    {
+      "source": "github_search",
+      "title": "readmet3xt-lab/foxhound",
+      "url": "https://github.com/readmet3xt-lab/foxhound",
+      "score": 3413
+    },
+    {
+      "source": "github_search",
+      "title": "xikhar/papercraft",
+      "url": "https://github.com/xikhar/papercraft",
+      "score": 2779
+    },
+    {
+      "source": "github_search",
+      "title": "qianyiai/KuroCat",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "score": 2650
+    }
+  ]
+}
