@@ -1,88 +1,88 @@
 {
-  "at": "2026-12-04T14:59:27.349Z",
-  "featureId": "web-learn-2026-12-04T14",
+  "at": "2026-12-04T18:05:33.490Z",
+  "featureId": "web-learn-2026-12-04T18",
   "slug": "clearinstall",
   "idea": {
-    "headline": "Enhance ClearInstall with Quantum-Safe Algorithms",
-    "summary": "By integrating post-quantum cryptographic algorithms, ClearInstall can ensure secure and future-proof package installations. This will protect users from potential vulnerabilities in the face of quantum computing threats while maintaining its local-first approach.",
+    "headline": "Enhancing ClearInstall Security and Efficiency",
+    "summary": "With the rise of HTTPS safety measures, AI advancements, and concerns over data privacy, it's crucial to update ClearInstall for safer connections and enhanced security. This will ensure users are protected against potential vulnerabilities while maintaining a user-friendly experience.",
     "actions": [
-      "Integrate Cloudflare's post-quantum cryptography solutions to secure network communications during install processes.",
-      "Implement Rex for enhanced security checks, ensuring that all dependencies are safe and up-to-date before installation.",
-      "Update the audit process to include post-quantum key exchange methods, such as those introduced in Tailscale v1.106, to protect against advanced cryptographic a"
+      "Implement automatic HTTPS connection checks for all package sources to ensure secure downloads.",
+      "Integrate real-time AI risk assessments during the install process, identifying potential threats like binding.gyp command expansion proactively.",
+      "Add data privacy features that prevent sensitive information from being shared with third parties, ensuring user trust and compliance."
     ]
   },
   "signals": [
     {
       "source": "hackernews",
-      "title": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "score": 965
-    },
-    {
-      "source": "hackernews",
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "score": 883
-    },
-    {
-      "source": "hackernews",
-      "title": "Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "score": 834
-    },
-    {
-      "source": "hackernews",
-      "title": "How far behind are open-weight models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "score": 739
-    },
-    {
-      "source": "hackernews",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "score": 722
-    },
-    {
-      "source": "hackernews",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "score": 537
-    },
-    {
-      "source": "hackernews",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "score": 473
-    },
-    {
-      "source": "hackernews",
       "title": "Keeping HTTPS Connections Safe in Chrome",
       "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "score": 386
+      "score": 447
     },
     {
       "source": "hackernews",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "score": 369
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "score": 411
     },
     {
       "source": "hackernews",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "score": 285
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "score": 404
+    },
+    {
+      "source": "hackernews",
+      "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+      "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+      "score": 363
     },
     {
       "source": "hackernews",
       "title": "Avoiding embarrassment is getting expensive",
       "url": "https://tornikeo.com/avoiding-embarrassment/",
-      "score": 250
+      "score": 341
     },
     {
       "source": "hackernews",
       "title": "How I almost found the eMudhra d=4 Private Key",
       "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "score": 233
+      "score": 297
+    },
+    {
+      "source": "hackernews",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "score": 273
+    },
+    {
+      "source": "hackernews",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "score": 234
+    },
+    {
+      "source": "hackernews",
+      "title": "Got PQC?",
+      "url": "https://www.gotpqc.com",
+      "score": 225
+    },
+    {
+      "source": "hackernews",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "score": 156
+    },
+    {
+      "source": "hackernews",
+      "title": "HN Jobs Trends",
+      "url": "https://hnjobs.mathieularose.com/",
+      "score": 132
+    },
+    {
+      "source": "hackernews",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "score": 116
     }
   ]
 }

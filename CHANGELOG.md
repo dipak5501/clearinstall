@@ -6111,3 +6111,21 @@ Signals:
 - Qwen4-35B-A3B
 - How far behind are open-weight models?
 - I quit big tech to build with AI
+
+## 2026-12-04 — web-learn-2026-12-04T18
+
+Enhancing ClearInstall Security and Efficiency
+
+With the rise of HTTPS safety measures, AI advancements, and concerns over data privacy, it's crucial to update ClearInstall for safer connections and enhanced security. This will ensure users are protected against potential vulnerabilities while maintaining a user-friendly experience.
+
+Suggested actions:
+- Implement automatic HTTPS connection checks for all package sources to ensure secure downloads.
+- Integrate real-time AI risk assessments during the install process, identifying potential threats like binding.gyp command expansion proactively.
+- Add data privacy features that prevent sensitive information from being shared with third parties, ensuring user trust and compliance.
+
+Signals:
+- Keeping HTTPS Connections Safe in Chrome
+- Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)
+- US banks are sharing Social Security numbers with advertising giants Reddit, X
+- Richest 0.01% of Americans now hold their largest share of wealth in US history
+- Avoiding embarrassment is getting expensive
