@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Public Trend Signals
 
-By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help developers make informed decisions before running installations, ensuring a safer development environment.
+Integrate real-time dependency analysis and security checks to improve ClearInstall’s risk assessment capabilities, ensuring users are informed about potential vulnerabilities before installation. Leverage advanced binding.gyp command expansion detection for enhanced local-first lockfile integrity.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
