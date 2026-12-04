@@ -6057,3 +6057,21 @@ Signals:
 - EL4CTEO/fast-anything
 - wrong-nebula/forma
 - alesha-pro/llm.asm
+
+## 2026-12-04 — web-learn-2026-12-04T08
+
+Enhance ClearInstall with Public Trend Signals
+
+Integrate public trend signals into ClearInstall to improve its lockfile and install-surface auditing capabilities, ensuring better security and transparency during npm/PyPI installations. Leverage real-time data for enhanced risk assessment before running installs.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- 4lwayz/portwatch-vi
+- nvdriver/nvdriver
+- wrong-nebula/forma
+- EL4CTEO/fast-anything
+- alesha-pro/llm.asm
