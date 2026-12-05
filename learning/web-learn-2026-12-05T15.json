@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-05T15:53:54.765Z",
+  "featureId": "web-learn-2026-12-05T15",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Public Trend Signals",
+    "summary": "Utilizing public trend signals, ClearInstall can improve its lockfile validation and install-surface auditing to better address potential risks associated with npm/PyPI packages. By incorporating real-time data from recent projects, the app can offer more accurate risk assessments and binding.gyp command expansions.",
+    "actions": [
+      "Integrate real-time package vulnerability alerts by analyzing signals from projects like wrong-nebula/forma and gary23w/f-ck_data_brokers to provide up-to-date ",
+      "Enhance the auditing process with insights from nvdriver/nvdriver and alesha-pro/llm.asm to detect potential binding.gyp command issues and other local-first ex",
+      "Implement dynamic risk assessments based on trends observed in projects such as nexu-io/opengame, Reukix/Reloc, and DeadInternetStudios/100x-engineer-skill to e"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "score": 9027
+    },
+    {
+      "source": "github_search",
+      "title": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "score": 6871
+    },
+    {
+      "source": "github_search",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 5978
+    },
+    {
+      "source": "github_search",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 5614
+    },
+    {
+      "source": "github_search",
+      "title": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 4902
+    },
+    {
+      "source": "github_search",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "score": 4648
+    },
+    {
+      "source": "github_search",
+      "title": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "score": 4436
+    },
+    {
+      "source": "github_search",
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 3578
+    },
+    {
+      "source": "github_search",
+      "title": "baidu/Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "score": 2926
+    },
+    {
+      "source": "github_search",
+      "title": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "score": 2496
+    },
+    {
+      "source": "github_search",
+      "title": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "score": 2270
+    },
+    {
+      "source": "github_search",
+      "title": "os6/nospeaker",
+      "url": "https://github.com/os6/nospeaker",
+      "score": 2225
+    }
+  ]
+}
