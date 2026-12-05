@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-05T00:18:18.987Z",
+  "updatedAt": "2026-12-05T03:25:13.828Z",
   "app": "ClearInstall",
-  "headline": "Enhancing ClearInstall with Public Trend Signals",
-  "summary": "By incorporating public trend signals, ClearInstall can improve its risk assessment and binding.gyp command expansion features, making the installation process safer and more secure for users. This will help in identifying potential vulnerabilities early on, ensuring a smoother development workflow.",
+  "headline": "Enhance ClearInstall with Public Trend Signals",
+  "summary": "By integrating signals from recent projects, ClearInstall can improve its risk assessment capabilities and user experience. This will ensure that users are better informed about potential issues before running installations.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 7712
+      "score": 7915
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 6660
+      "score": 6683
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 5833
+      "score": 5859
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5456
+      "score": 5486
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4843
+      "score": 4850
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4558
+      "score": 4576
     }
   ]
 }
