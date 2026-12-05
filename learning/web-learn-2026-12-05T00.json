@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-05T00:18:18.987Z",
+  "featureId": "web-learn-2026-12-05T00",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhancing ClearInstall with Public Trend Signals",
+    "summary": "By incorporating public trend signals, ClearInstall can improve its risk assessment and binding.gyp command expansion features, making the installation process safer and more secure for users. This will help in identifying potential vulnerabilities early on, ensuring a smoother development workflow.",
+    "actions": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "score": 7712
+    },
+    {
+      "source": "github_search",
+      "title": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "score": 6660
+    },
+    {
+      "source": "github_search",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 5833
+    },
+    {
+      "source": "github_search",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 5456
+    },
+    {
+      "source": "github_search",
+      "title": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 4843
+    },
+    {
+      "source": "github_search",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "score": 4558
+    },
+    {
+      "source": "github_search",
+      "title": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "score": 4264
+    },
+    {
+      "source": "github_search",
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 3160
+    },
+    {
+      "source": "github_search",
+      "title": "baidu/Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "score": 2827
+    },
+    {
+      "source": "github_search",
+      "title": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "score": 2297
+    },
+    {
+      "source": "github_search",
+      "title": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "score": 2244
+    },
+    {
+      "source": "github_search",
+      "title": "os6/nospeaker",
+      "url": "https://github.com/os6/nospeaker",
+      "score": 2214
+    }
+  ]
+}

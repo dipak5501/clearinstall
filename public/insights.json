@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-04T21:11:16.557Z",
+  "updatedAt": "2026-12-05T00:18:18.987Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Real-Time Dependency Risk Alerts",
-  "summary": "Integrate real-time dependency risk alerts and binding.gyp command expansion visibility to ensure secure local-first installations. Improve user experience by providing actionable insights before running installs.",
+  "headline": "Enhancing ClearInstall with Public Trend Signals",
+  "summary": "By incorporating public trend signals, ClearInstall can improve its risk assessment and binding.gyp command expansion features, making the installation process safer and more secure for users. This will help in identifying potential vulnerabilities early on, ensuring a smoother development workflow.",
   "actions": [
-    "Implement a feature that scans for known vulnerabilities in npm/PyPI packages using public trend signals like '4lwayz/portwatch-vi' and 'wrong-nebula/forma'.",
-    "Add support for binding.gyp command expansion checks to prevent potential security risks associated with native modules.",
-    "Develop an interactive install-surface auditor that displays real-time risk assessments, helping users make informed decisions about their installations."
+    "[object Object]",
+    "[object Object]",
+    "[object Object]"
   ],
   "signals": [
     {
       "source": "github_search",
-      "title": "4lwayz/portwatch-vi",
-      "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8442
-    },
-    {
-      "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 7512
+      "score": 7712
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 6630
-    },
-    {
-      "source": "github_search",
-      "title": "EL4CTEO/fast-anything",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 6430
+      "score": 6660
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 5814
+      "score": 5833
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5447
+      "score": 5456
+    },
+    {
+      "source": "github_search",
+      "title": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 4843
+    },
+    {
+      "source": "github_search",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "score": 4558
     }
   ]
 }
