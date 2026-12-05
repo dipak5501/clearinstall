@@ -6273,3 +6273,21 @@ Signals:
 - alesha-pro/llm.asm
 - nexu-io/opengame
 - Reukix/Reloc
+
+## 2026-12-05 — web-learn-2026-12-05T22
+
+Enhance ClearInstall with Trend Signals
+
+Integrate real-time dependency analysis to identify potential security risks and optimize installation processes, ensuring a safer and more efficient local-first development environment.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
+- Reukix/Reloc
