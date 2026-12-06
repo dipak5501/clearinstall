@@ -6399,3 +6399,21 @@ Signals:
 - alesha-pro/llm.asm
 - nexu-io/opengame
 - Reukix/Reloc
+
+## 2026-12-06 — web-learn-2026-12-06T19
+
+Enhance ClearInstall with Public Trend Signals
+
+By integrating signals from projects like forma, nvdriver, and llm.asm, ClearInstall can improve its risk assessment capabilities for npm/PyPI packages, enhancing user trust and security during installations. This integration will also help in identifying potential vulnerabilities early on.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
+- gamingwithhomie/larp
