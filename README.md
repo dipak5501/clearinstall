@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Trend Signals
+**Latest:** Enhance ClearInstall with Public Trend Signals
 
-Integrate real-time dependency analysis to identify potential security risks and optimize installation processes, ensuring a safer and more efficient local-first development environment.
+By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm and PyPI packages. This improvement will ensure users are aware of potential issues such as binding.gyp command expansion before installation.
 
 See `learning/LATEST.json` and `public/insights.json`.
 

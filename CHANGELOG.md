@@ -6291,3 +6291,21 @@ Signals:
 - alesha-pro/llm.asm
 - nexu-io/opengame
 - Reukix/Reloc
+
+## 2026-12-06 — web-learn-2026-12-06T01
+
+Enhance ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm and PyPI packages. This improvement will ensure users are aware of potential issues such as binding.gyp command expansion before installation.
+
+Suggested actions:
+- Integrate real-time package risk assessment tools to analyze the signals from projects like wrong-nebula/forma, which focuses on security vulnerabilities.
+- Develop a feature that monitors and alerts users about known risks in packages, similar to what nvdriver/nvdriver does for driver-related issues, ensuring Clear
+- Implement a mechanism to check for and warn against the use of potentially harmful or deprecated commands like binding.gyp, as seen in projects such as alesha-p
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
+- Reukix/Reloc
