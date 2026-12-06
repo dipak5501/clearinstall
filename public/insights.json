@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T10:37:28.421Z",
+  "updatedAt": "2026-12-06T13:44:21.726Z",
   "app": "ClearInstall",
   "headline": "Enhance ClearInstall with Trend Signals",
-  "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm and PyPI packages. This will help users make informed decisions before running installations, ensuring a safer development environment.",
+  "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm and PyPI packages. This improvement will help users avoid potential issues like command expansion in binding.gyp files.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 10549
+      "score": 10726
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7171
+      "score": 7209
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6216
+      "score": 6269
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5730
+      "score": 5759
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4945
+      "score": 4953
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4741
+      "score": 4760
     }
   ]
 }

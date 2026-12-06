@@ -6363,3 +6363,21 @@ Signals:
 - alesha-pro/llm.asm
 - nexu-io/opengame
 - Reukix/Reloc
+
+## 2026-12-06 — web-learn-2026-12-06T13
+
+Enhance ClearInstall with Trend Signals
+
+By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm and PyPI packages. This improvement will help users avoid potential issues like command expansion in binding.gyp files.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
+- Reukix/Reloc
