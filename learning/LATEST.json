@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-06T19:58:39.927Z",
-  "featureId": "web-learn-2026-12-06T19",
+  "at": "2026-12-06T23:06:07.096Z",
+  "featureId": "web-learn-2026-12-06T23",
   "slug": "clearinstall",
   "idea": {
-    "headline": "Enhance ClearInstall with Public Trend Signals",
-    "summary": "By integrating signals from projects like forma, nvdriver, and llm.asm, ClearInstall can improve its risk assessment capabilities for npm/PyPI packages, enhancing user trust and security during installations. This integration will also help in identifying potential vulnerabilities early on.",
+    "headline": "Enhance ClearInstall with Trend Signals",
+    "summary": "By integrating public trend signals, ClearInstall can refine its audit process to better identify and mitigate risks associated with npm/PyPI packages, including command expansions like binding.gyp. This will ensure a safer installation environment for developers.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 11043
+      "score": 11150
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7302
+      "score": 7327
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6335
+      "score": 6372
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5803
+      "score": 5813
     },
     {
       "source": "github_search",
       "title": "gamingwithhomie/larp",
       "url": "https://github.com/gamingwithhomie/larp",
-      "score": 5155
+      "score": 5570
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4982
+      "score": 4984
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4801
+      "score": 4829
     },
     {
       "source": "github_search",
       "title": "DeadInternetStudios/100x-engineer-skill",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "score": 4730
+      "score": 4800
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 4325
+      "score": 4415
     },
     {
       "source": "github_search",
       "title": "baidu/Unlimited-SVG",
       "url": "https://github.com/baidu/Unlimited-SVG",
-      "score": 3351
+      "score": 3400
     },
     {
       "source": "github_search",
       "title": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "score": 2704
+      "score": 2720
     },
     {
       "source": "github_search",
       "title": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "score": 2459
+      "score": 2531
     }
   ]
 }
