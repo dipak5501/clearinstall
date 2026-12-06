@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-06T01:16:10.533Z",
-  "featureId": "web-learn-2026-12-06T01",
+  "at": "2026-12-06T04:23:10.894Z",
+  "featureId": "web-learn-2026-12-06T04",
   "slug": "clearinstall",
   "idea": {
-    "headline": "Enhance ClearInstall with Public Trend Signals",
-    "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm and PyPI packages. This improvement will ensure users are aware of potential issues such as binding.gyp command expansion before installation.",
+    "headline": "Enhance ClearInstall with Trend Signals",
+    "summary": "By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help users make informed decisions before installing dependencies, ensuring a safer development environment.",
     "actions": [
-      "Integrate real-time package risk assessment tools to analyze the signals from projects like wrong-nebula/forma, which focuses on security vulnerabilities.",
-      "Develop a feature that monitors and alerts users about known risks in packages, similar to what nvdriver/nvdriver does for driver-related issues, ensuring Clear",
-      "Implement a mechanism to check for and warn against the use of potentially harmful or deprecated commands like binding.gyp, as seen in projects such as alesha-p"
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
     ]
   },
   "signals": [
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 9806
+      "score": 10041
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7056
+      "score": 7099
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6126
+      "score": 6157
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5638
+      "score": 5671
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4911
+      "score": 4925
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4692
+      "score": 4714
     },
     {
       "source": "github_search",
       "title": "DeadInternetStudios/100x-engineer-skill",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "score": 4486
+      "score": 4506
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 3748
+      "score": 3817
     },
     {
       "source": "github_search",
       "title": "baidu/Unlimited-SVG",
       "url": "https://github.com/baidu/Unlimited-SVG",
-      "score": 2962
+      "score": 2988
+    },
+    {
+      "source": "github_search",
+      "title": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "score": 2681
     },
     {
       "source": "github_search",
       "title": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "score": 2542
+      "score": 2562
     },
     {
       "source": "github_search",
       "title": "beautifulrem/tdl-next",
       "url": "https://github.com/beautifulrem/tdl-next",
-      "score": 2223
-    },
-    {
-      "source": "github_search",
-      "title": "lobomfz/VIctory-xmem",
-      "url": "https://github.com/lobomfz/VIctory-xmem",
-      "score": 2220
+      "score": 2250
     }
   ]
 }
