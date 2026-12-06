@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-06T13:44:21.726Z",
+  "updatedAt": "2026-12-06T16:51:21.927Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Trend Signals",
-  "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm and PyPI packages. This improvement will help users avoid potential issues like command expansion in binding.gyp files.",
+  "headline": "Enhance ClearInstall with Real-Time Dependency Risk Analysis",
+  "summary": "Integrate real-time dependency risk analysis to provide users with up-to-date security insights, expand support for additional package managers, and implement dynamic binding.gyp command expansion checks.",
   "actions": [
-    "[object Object]",
-    "[object Object]",
-    "[object Object]"
+    "Add real-time vulnerability scanning for npm and PyPI packages, leveraging public trend signals to alert users of potential risks before installation.",
+    "Extend ClearInstall's compatibility to include more package managers like Cargo (Rust) and pipenv to cover a broader range of development environments.",
+    "Implement dynamic binding.gyp command expansion checks to ensure that any potentially harmful or outdated commands are flagged during the install process."
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 10726
+      "score": 10900
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7209
+      "score": 7268
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6269
+      "score": 6302
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5759
+      "score": 5784
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4953
+      "score": 4972
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4760
+      "score": 4780
     }
   ]
 }
