@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-07T05:20:18.546Z",
+  "updatedAt": "2026-12-07T08:27:12.039Z",
   "app": "ClearInstall",
   "headline": "Enhance ClearInstall with Public Trend Signals",
-  "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI packages, especially concerning binding.gyp command expansion. This will ensure a safer and more secure installation process for developers.",
+  "summary": "By integrating signals from projects like forma, nvdriver, and larp, ClearInstall can improve its lockfile analysis to better detect potential risks in npm/PyPI packages, including command expansions. This will help users make informed decisions before installation.",
   "actions": [
-    "Integrate real-time package audit data from projects like wrong-nebula/forma to detect potential vulnerabilities in dependencies before installation.",
-    "Implement risk assessments based on the nvdriver/nvdriver project's insights into driver-related packages, ensuring that ClearInstall can handle and warn about ",
-    "Utilize the findings from alesha-pro/llm.asm to enhance the analysis of package bindings and commands, particularly focusing on binding.gyp files to prevent acc"
+    "Integrate public trend signals from projects such as wrong-nebula/forma for enhanced package risk assessment.",
+    "Expand the audit scope to include command expansion checks similar to those used by nvdriver/nvdriver and alesha-pro/llm.asm.",
+    "Implement real-time analysis of lockfile dependencies, inspired by nexu-io/opengame, to provide up-to-date security insights."
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 11564
+      "score": 11794
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7384
+      "score": 7414
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 6491
+      "score": 6977
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6435
+      "score": 6473
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5878
+      "score": 5925
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 5006
+      "score": 5016
     }
   ]
 }

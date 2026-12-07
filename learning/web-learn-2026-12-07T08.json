@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-07T08:27:12.039Z",
+  "featureId": "web-learn-2026-12-07T08",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Public Trend Signals",
+    "summary": "By integrating signals from projects like forma, nvdriver, and larp, ClearInstall can improve its lockfile analysis to better detect potential risks in npm/PyPI packages, including command expansions. This will help users make informed decisions before installation.",
+    "actions": [
+      "Integrate public trend signals from projects such as wrong-nebula/forma for enhanced package risk assessment.",
+      "Expand the audit scope to include command expansion checks similar to those used by nvdriver/nvdriver and alesha-pro/llm.asm.",
+      "Implement real-time analysis of lockfile dependencies, inspired by nexu-io/opengame, to provide up-to-date security insights."
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "score": 11794
+    },
+    {
+      "source": "github_search",
+      "title": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "score": 7414
+    },
+    {
+      "source": "github_search",
+      "title": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "score": 6977
+    },
+    {
+      "source": "github_search",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 6473
+    },
+    {
+      "source": "github_search",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 5925
+    },
+    {
+      "source": "github_search",
+      "title": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 5016
+    },
+    {
+      "source": "github_search",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "score": 4864
+    },
+    {
+      "source": "github_search",
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 4666
+    },
+    {
+      "source": "github_search",
+      "title": "baidu/Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "score": 3595
+    },
+    {
+      "source": "github_search",
+      "title": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "score": 2850
+    },
+    {
+      "source": "github_search",
+      "title": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "score": 2722
+    },
+    {
+      "source": "github_search",
+      "title": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "score": 2482
+    }
+  ]
+}

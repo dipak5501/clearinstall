@@ -6471,3 +6471,21 @@ Signals:
 - larpcity/larp
 - alesha-pro/llm.asm
 - nexu-io/opengame
+
+## 2026-12-07 — web-learn-2026-12-07T08
+
+Enhance ClearInstall with Public Trend Signals
+
+By integrating signals from projects like forma, nvdriver, and larp, ClearInstall can improve its lockfile analysis to better detect potential risks in npm/PyPI packages, including command expansions. This will help users make informed decisions before installation.
+
+Suggested actions:
+- Integrate public trend signals from projects such as wrong-nebula/forma for enhanced package risk assessment.
+- Expand the audit scope to include command expansion checks similar to those used by nvdriver/nvdriver and alesha-pro/llm.asm.
+- Implement real-time analysis of lockfile dependencies, inspired by nexu-io/opengame, to provide up-to-date security insights.
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- larpcity/larp
+- alesha-pro/llm.asm
+- nexu-io/opengame
