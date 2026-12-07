@@ -1,88 +1,88 @@
 {
-  "at": "2026-12-07T14:41:41.208Z",
-  "featureId": "web-learn-2026-12-07T14",
+  "at": "2026-12-07T17:47:32.036Z",
+  "featureId": "web-learn-2026-12-07T17",
   "slug": "clearinstall",
   "idea": {
-    "headline": "Enhancing ClearInstall's Security and Usability",
-    "summary": "By incorporating hardware design principles and security measures, ClearInstall can better protect against RCE exploits while improving its user interface for a seamless experience. Additionally, leveraging LoRa technology could enable off-grid functionality, ensuring reliable package installation even in remote areas.",
+    "headline": "Enhance ClearInstall with Public Trend Signals",
+    "summary": "By integrating public trend signals, ClearInstall can improve its risk assessment capabilities for npm and PyPI packages, ensuring users are aware of potential issues before installation. This will enhance user trust and security.",
     "actions": [
-      "[object Object]",
-      "[object Object]",
-      "[object Object]"
+      "Integrate real-time package vulnerability alerts to warn users about known risks associated with specific dependencies.",
+      "Expand the audit scope to include more granular checks such as binding.gyp command usage in Node.js projects, ensuring all potential risks are identified.",
+      "Implement machine learning models based on trending repositories like 'wrong-nebula/sculta' and 'nvdriver/nvdriver' to predict and flag potentially malicious or"
     ]
   },
   "signals": [
     {
-      "source": "hackernews",
-      "title": "Hardware design rules you should never break",
-      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-      "score": 418
+      "source": "github_search",
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "score": 12467
     },
     {
-      "source": "hackernews",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "score": 400
+      "source": "github_search",
+      "title": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "score": 8572
     },
     {
-      "source": "hackernews",
-      "title": "RCE Exploit in TeamViewer",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "score": 254
+      "source": "github_search",
+      "title": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "score": 7523
     },
     {
-      "source": "hackernews",
-      "title": "FreeCAD 26.3 released, moving to three releases a year",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-      "score": 242
+      "source": "github_search",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 6543
     },
     {
-      "source": "hackernews",
-      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-      "score": 213
+      "source": "github_search",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 6021
     },
     {
-      "source": "hackernews",
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "score": 195
+      "source": "github_search",
+      "title": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 5046
     },
     {
-      "source": "hackernews",
-      "title": "So all software is free as in money now?",
-      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-      "score": 180
+      "source": "github_search",
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 4924
     },
     {
-      "source": "hackernews",
-      "title": "Visited Links Are Purple",
-      "url": "https://dbushell.com/2026/11/16/visited-links/",
-      "score": 163
+      "source": "github_search",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "score": 4919
     },
     {
-      "source": "hackernews",
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "score": 131
+      "source": "github_search",
+      "title": "baidu/Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "score": 3770
     },
     {
-      "source": "hackernews",
-      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-      "url": "https://wasmdroid.dev/",
-      "score": 127
+      "source": "github_search",
+      "title": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "score": 2946
     },
     {
-      "source": "hackernews",
-      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
-      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
-      "score": 100
+      "source": "github_search",
+      "title": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "score": 2900
     },
     {
-      "source": "hackernews",
-      "title": "Tesla, SpaceX Call Off Merger Talks",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
-      "score": 98
+      "source": "github_search",
+      "title": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "score": 2568
     }
   ]
 }

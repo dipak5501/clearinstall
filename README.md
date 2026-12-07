@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhancing ClearInstall's Security and Usability
+**Latest:** Enhance ClearInstall with Public Trend Signals
 
-By incorporating hardware design principles and security measures, ClearInstall can better protect against RCE exploits while improving its user interface for a seamless experience. Additionally, leveraging LoRa technology could enable off-grid functionality, ensuring reliable package installation even in remote areas.
+By integrating public trend signals, ClearInstall can improve its risk assessment capabilities for npm and PyPI packages, ensuring users are aware of potential issues before installation. This will enhance user trust and security.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
