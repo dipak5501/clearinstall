@@ -6543,3 +6543,21 @@ Signals:
 - nvdriver/nvdriver
 - alesha-pro/llm.asm
 - nexu-io/opengame
+
+## 2026-12-07 — web-learn-2026-12-07T20
+
+Enhance ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI packages, especially concerning binding.gyp command expansion. This will ensure a safer installation process for developers.
+
+Suggested actions:
+- Integrate real-time package risk assessments from repositories like wrong-nebula/sculta to warn users about potential vulnerabilities in their dependencies.
+- Implement automated checks based on larpcity/larp's community feedback and issue tracking to flag problematic packages early in the development lifecycle.
+- Use nvdriver/nvdriver's performance metrics to optimize installation times, ensuring that ClearInstall remains fast even with complex package dependencies.
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
