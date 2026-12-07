@@ -6435,3 +6435,21 @@ Signals:
 - alesha-pro/llm.asm
 - nexu-io/opengame
 - gamingwithhomie/larp
+
+## 2026-12-07 — web-learn-2026-12-07T02
+
+Enhance ClearInstall with Trend Signals
+
+By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help developers make informed decisions before running installs, ensuring a safer development environment.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- larpcity/larp
+- nexu-io/opengame

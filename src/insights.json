@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T23:06:07.096Z",
+  "updatedAt": "2026-12-07T02:13:00.762Z",
   "app": "ClearInstall",
   "headline": "Enhance ClearInstall with Trend Signals",
-  "summary": "By integrating public trend signals, ClearInstall can refine its audit process to better identify and mitigate risks associated with npm/PyPI packages, including command expansions like binding.gyp. This will ensure a safer installation environment for developers.",
+  "summary": "By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help developers make informed decisions before running installs, ensuring a safer development environment.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 11150
+      "score": 11323
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7327
+      "score": 7350
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6372
+      "score": 6407
+    },
+    {
+      "source": "github_search",
+      "title": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "score": 6014
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5813
-    },
-    {
-      "source": "github_search",
-      "title": "gamingwithhomie/larp",
-      "url": "https://github.com/gamingwithhomie/larp",
-      "score": 5570
+      "score": 5841
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4984
+      "score": 4991
     }
   ]
 }
