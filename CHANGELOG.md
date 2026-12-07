@@ -6489,3 +6489,21 @@ Signals:
 - larpcity/larp
 - alesha-pro/llm.asm
 - nexu-io/opengame
+
+## 2026-12-07 — web-learn-2026-12-07T11
+
+Enhance ClearInstall with Risk Detection
+
+Integrate real-time risk detection for npm and PyPI packages, expand command expansion checks to include more file types, and introduce a user-friendly interface for easier navigation of audit results.
+
+Suggested actions:
+- Implement dynamic risk assessment by integrating public trend signals from repositories like wrong-nebula/forma and larpcity/larp to identify potential security
+- Expand the command expansion checks to include additional file types such as .sh, .bat, and .cmd beyond .gyp files, ensuring a comprehensive audit of all possib
+- Develop a more intuitive user interface that clearly highlights risky packages and provides detailed explanations for each potential threat, making it easier fo
+
+Signals:
+- wrong-nebula/forma
+- larpcity/larp
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame

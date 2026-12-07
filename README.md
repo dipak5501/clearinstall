@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Public Trend Signals
+**Latest:** Enhance ClearInstall with Risk Detection
 
-By integrating signals from projects like forma, nvdriver, and larp, ClearInstall can improve its lockfile analysis to better detect potential risks in npm/PyPI packages, including command expansions. This will help users make informed decisions before installation.
+Integrate real-time risk detection for npm and PyPI packages, expand command expansion checks to include more file types, and introduce a user-friendly interface for easier navigation of audit results.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
