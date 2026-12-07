@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Risk Detection
+**Latest:** Enhancing ClearInstall's Security and Usability
 
-Integrate real-time risk detection for npm and PyPI packages, expand command expansion checks to include more file types, and introduce a user-friendly interface for easier navigation of audit results.
+By incorporating hardware design principles and security measures, ClearInstall can better protect against RCE exploits while improving its user interface for a seamless experience. Additionally, leveraging LoRa technology could enable off-grid functionality, ensuring reliable package installation even in remote areas.
 
 See `learning/LATEST.json` and `public/insights.json`.
 

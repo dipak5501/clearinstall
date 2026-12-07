@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-07T14:41:41.208Z",
+  "featureId": "web-learn-2026-12-07T14",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhancing ClearInstall's Security and Usability",
+    "summary": "By incorporating hardware design principles and security measures, ClearInstall can better protect against RCE exploits while improving its user interface for a seamless experience. Additionally, leveraging LoRa technology could enable off-grid functionality, ensuring reliable package installation even in remote areas.",
+    "actions": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "signals": [
+    {
+      "source": "hackernews",
+      "title": "Hardware design rules you should never break",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "score": 418
+    },
+    {
+      "source": "hackernews",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "score": 400
+    },
+    {
+      "source": "hackernews",
+      "title": "RCE Exploit in TeamViewer",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "score": 254
+    },
+    {
+      "source": "hackernews",
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "score": 242
+    },
+    {
+      "source": "hackernews",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "score": 213
+    },
+    {
+      "source": "hackernews",
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "score": 195
+    },
+    {
+      "source": "hackernews",
+      "title": "So all software is free as in money now?",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "score": 180
+    },
+    {
+      "source": "hackernews",
+      "title": "Visited Links Are Purple",
+      "url": "https://dbushell.com/2026/11/16/visited-links/",
+      "score": 163
+    },
+    {
+      "source": "hackernews",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "score": 131
+    },
+    {
+      "source": "hackernews",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "url": "https://wasmdroid.dev/",
+      "score": 127
+    },
+    {
+      "source": "hackernews",
+      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+      "score": 100
+    },
+    {
+      "source": "hackernews",
+      "title": "Tesla, SpaceX Call Off Merger Talks",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+      "score": 98
+    }
+  ]
+}
