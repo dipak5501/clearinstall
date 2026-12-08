@@ -6633,3 +6633,21 @@ Signals:
 - nvdriver/nvdriver
 - alesha-pro/llm.asm
 - nexu-io/opengame
+
+## 2026-12-08 — web-learn-2026-12-08T12
+
+Enhance ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and provide more accurate warnings about potential issues during npm/PyPI installations. This will help users make informed decisions before running the install command.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame

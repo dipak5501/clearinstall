@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-08T09:22:01.487Z",
+  "updatedAt": "2026-12-08T12:28:58.040Z",
   "app": "ClearInstall",
-  "headline": "Enhancing ClearInstall with Public Trend Signals",
-  "summary": "By integrating public trend signals, ClearInstall can improve its lockfile and install-surface auditing capabilities to better detect risks associated with npm/PyPI packages, including potential command expansions like binding.gyp. This will ensure safer installations for users.",
+  "headline": "Enhance ClearInstall with Public Trend Signals",
+  "summary": "By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and provide more accurate warnings about potential issues during npm/PyPI installations. This will help users make informed decisions before running the install command.",
   "actions": [
-    "Integrate real-time package dependency analysis tools to quickly identify any known vulnerabilities or risky dependencies before installation.",
-    "Implement a feature that scans and alerts about potential command expansion risks, such as those associated with `binding.gyp` files, ensuring user safety durin",
-    "Utilize public trend signals from repositories like GitHub to proactively warn users about recently discovered security issues or deprecated packages in their p"
+    "[object Object]",
+    "[object Object]",
+    "[object Object]"
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 13271
+      "score": 13420
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 10227
+      "score": 10662
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7649
+      "score": 7665
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6634
+      "score": 6664
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 6148
+      "score": 6193
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 5354
+      "score": 5482
     }
   ]
 }
