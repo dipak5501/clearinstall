@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T18:43:04.382Z",
+  "updatedAt": "2026-12-08T21:49:54.985Z",
   "app": "ClearInstall",
   "headline": "Enhance ClearInstall with Public Trend Signals",
-  "summary": "By incorporating public trend signals, ClearInstall can improve its risk assessment capabilities and provide more accurate insights before installations. This will help users avoid potential issues related to package dependencies and command expansions.",
+  "summary": "By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and provide more accurate insights into potential installation risks before execution. This will help users make informed decisions about their dependencies.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 13712
+      "score": 13857
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 11512
+      "score": 11790
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7704
+      "score": 7724
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6713
+      "score": 6727
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 6239
+      "score": 6247
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 5662
+      "score": 5709
     }
   ]
 }
