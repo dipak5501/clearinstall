@@ -6597,3 +6597,21 @@ Signals:
 - nvdriver/nvdriver
 - alesha-pro/llm.asm
 - nexu-io/opengame
+
+## 2026-12-08 — web-learn-2026-12-08T06
+
+Enhance ClearInstall with Real-Time Dependency Risk Alerts
+
+Integrate public trend signals into ClearInstall to provide real-time dependency risk alerts, improving the accuracy of binding.gyp command expansion checks, and offering a more comprehensive audit surface for local-first installations.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
