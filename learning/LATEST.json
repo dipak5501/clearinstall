@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-09T16:30:44.949Z",
-  "featureId": "web-learn-2026-12-09T16",
+  "at": "2026-12-09T19:36:45.658Z",
+  "featureId": "web-learn-2026-12-09T19",
   "slug": "clearinstall",
   "idea": {
     "headline": "Enhance ClearInstall with Public Trend Signals",
-    "summary": "By incorporating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help users make informed decisions about their local-first installations before running any npm/PyPI commands.",
+    "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI packages. This will ensure that users have a safer and more secure installation process by addressing potential issues like binding.gyp command expansion before the install is run.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 15161
+      "score": 15513
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 13596
+      "score": 13817
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7812
+      "score": 7822
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 6354
+      "score": 6432
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 5110
+      "score": 5120
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 4307
+      "score": 4486
     },
     {
       "source": "github_search",
       "title": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "score": 3525
+      "score": 3545
     },
     {
       "source": "github_search",
       "title": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "score": 3405
+      "score": 3419
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 2976
+      "score": 3243
     },
     {
       "source": "github_search",
       "title": "beautifulrem/tdl-next",
       "url": "https://github.com/beautifulrem/tdl-next",
-      "score": 2946
+      "score": 2947
     },
     {
       "source": "github_search",
       "title": "ibelick/skills",
       "url": "https://github.com/ibelick/skills",
-      "score": 2876
+      "score": 2887
     },
     {
       "source": "github_search",
       "title": "MiniMax-AI/MFlashKV",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "score": 2597
+      "score": 2621
     }
   ]
 }
