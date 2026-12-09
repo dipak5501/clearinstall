@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-08T21:49:54.985Z",
-  "featureId": "web-learn-2026-12-08T21",
+  "at": "2026-12-09T00:56:43.150Z",
+  "featureId": "web-learn-2026-12-09T00",
   "slug": "clearinstall",
   "idea": {
-    "headline": "Enhance ClearInstall with Public Trend Signals",
-    "summary": "By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and provide more accurate insights into potential installation risks before execution. This will help users make informed decisions about their dependencies.",
+    "headline": "Enhance ClearInstall with Trend Signals",
+    "summary": "By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help users make informed decisions before running installations, ensuring a safer local-first environment.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 13857
+      "score": 13983
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 11790
+      "score": 12035
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7724
-    },
-    {
-      "source": "github_search",
-      "title": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6727
-    },
-    {
-      "source": "github_search",
-      "title": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "score": 6247
+      "score": 7738
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 5709
-    },
-    {
-      "source": "github_search",
-      "title": "Reukix/Reloc",
-      "url": "https://github.com/Reukix/Reloc",
-      "score": 5133
+      "score": 5764
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 5038
-    },
-    {
-      "source": "github_search",
-      "title": "baidu/Unlimited-SVG",
-      "url": "https://github.com/baidu/Unlimited-SVG",
-      "score": 4162
+      "score": 5057
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 3529
+      "score": 3562
     },
     {
       "source": "github_search",
       "title": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "score": 3254
+      "score": 3313
     },
     {
       "source": "github_search",
       "title": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "score": 3183
+      "score": 3201
+    },
+    {
+      "source": "github_search",
+      "title": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "score": 2842
+    },
+    {
+      "source": "github_search",
+      "title": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "score": 2790
+    },
+    {
+      "source": "github_search",
+      "title": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "score": 2371
+    },
+    {
+      "source": "github_search",
+      "title": "lobomfz/VIctory-xmem",
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "score": 2266
     }
   ]
 }
