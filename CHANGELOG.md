@@ -6723,3 +6723,21 @@ Signals:
 - nvdriver/nvdriver
 - mxhm11cr/WSM
 - gary23w/f-ck_data_brokers
+
+## 2026-12-09 — web-learn-2026-12-09T04
+
+Enhancing ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI packages, especially concerning binding.gyp command expansion. This will improve user trust and security in local-first installations.
+
+Suggested actions:
+- Integrate real-time package audit data from popular repositories to warn users about potential vulnerabilities before installation.
+- Develop a feature that scans for known risky bindings or commands within npm/PyPI packages, providing clear explanations and alternatives.
+- Implement machine learning models based on historical data from similar projects (e.g., wrong-nebula/sculta) to predict and flag potentially harmful dependencie
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- mxhm11cr/WSM
+- gary23w/f-ck_data_brokers
