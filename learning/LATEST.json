@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-09T04:03:24.811Z",
-  "featureId": "web-learn-2026-12-09T04",
+  "at": "2026-12-09T07:10:47.551Z",
+  "featureId": "web-learn-2026-12-09T07",
   "slug": "clearinstall",
   "idea": {
-    "headline": "Enhancing ClearInstall with Public Trend Signals",
-    "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI packages, especially concerning binding.gyp command expansion. This will improve user trust and security in local-first installations.",
+    "headline": "Enhance ClearInstall with Trend Signals",
+    "summary": "Integrate real-time dependency analysis and risk assessment to improve the accuracy of install-time warnings. Implement user feedback mechanisms for better issue tracking and resolution. Optimize performance by reducing unnecessary command expansions during installation checks.",
     "actions": [
-      "Integrate real-time package audit data from popular repositories to warn users about potential vulnerabilities before installation.",
-      "Develop a feature that scans for known risky bindings or commands within npm/PyPI packages, providing clear explanations and alternatives.",
-      "Implement machine learning models based on historical data from similar projects (e.g., wrong-nebula/sculta) to predict and flag potentially harmful dependencie"
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
     ]
   },
   "signals": [
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 14164
+      "score": 14345
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 12355
+      "score": 12650
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7752
+      "score": 7765
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 5855
+      "score": 6013
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 5070
+      "score": 5081
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 3656
+      "score": 3737
     },
     {
       "source": "github_search",
       "title": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "score": 3363
+      "score": 3403
     },
     {
       "source": "github_search",
       "title": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "score": 3242
+      "score": 3273
     },
     {
       "source": "github_search",
       "title": "beautifulrem/tdl-next",
       "url": "https://github.com/beautifulrem/tdl-next",
-      "score": 2871
+      "score": 2910
     },
     {
       "source": "github_search",
       "title": "ibelick/skills",
       "url": "https://github.com/ibelick/skills",
-      "score": 2809
+      "score": 2824
     },
     {
       "source": "github_search",
       "title": "MiniMax-AI/MFlashKV",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "score": 2432
+      "score": 2467
     },
     {
       "source": "github_search",
       "title": "sol1560/Captae",
       "url": "https://github.com/sol1560/Captae",
-      "score": 2278
+      "score": 2286
     }
   ]
 }

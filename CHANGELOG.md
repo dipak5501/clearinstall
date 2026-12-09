@@ -6741,3 +6741,21 @@ Signals:
 - nvdriver/nvdriver
 - mxhm11cr/WSM
 - gary23w/f-ck_data_brokers
+
+## 2026-12-09 — web-learn-2026-12-09T07
+
+Enhance ClearInstall with Trend Signals
+
+Integrate real-time dependency analysis and risk assessment to improve the accuracy of install-time warnings. Implement user feedback mechanisms for better issue tracking and resolution. Optimize performance by reducing unnecessary command expansions during installation checks.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- mxhm11cr/WSM
+- gary23w/f-ck_data_brokers
