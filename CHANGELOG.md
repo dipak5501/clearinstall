@@ -6831,3 +6831,21 @@ Signals:
 - nvdriver/nvdriver
 - mxhm11cr/WSM
 - gary23w/f-ck_data_brokers
+
+## 2026-12-09 — web-learn-2026-12-09T22
+
+Enhance ClearInstall with Trend Signals
+
+By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help developers make informed decisions before running installations, ensuring a safer development environment.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- mxhm11cr/WSM
+- gary23w/f-ck_data_brokers
