@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-10T01:49:08.743Z",
+  "updatedAt": "2026-12-10T04:56:04.257Z",
   "app": "ClearInstall",
-  "headline": "Enhancing ClearInstall with Public Trend Signals",
-  "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI packages, especially those involving command expansion in binding.gyp files. This will enhance user trust and security.",
+  "headline": "Enhance ClearInstall with Public Trend Signals",
+  "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI packages, especially concerning binding.gyp command expansion. This will ensure a safer local-first development environment for users.",
   "actions": [
-    "Integrate real-time package risk assessments based on recent trending projects like wrong-nebula/sculta and nvdriver/nvdriver to detect potential vulnerabilitie",
-    "Develop a feature that scans for suspicious command expansions, such as those seen in mxhm11cr/WSM, to prevent unauthorized code execution during installations.",
-    "Implement a dynamic risk score system using signals from projects like HKUDS/Game-Anything and RitOnchain/awesome-claude-trading to prioritize and alert users a"
+    "[object Object]",
+    "[object Object]",
+    "[object Object]"
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 15984
+      "score": 16176
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 14228
+      "score": 14463
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7842
+      "score": 7850
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 6561
+      "score": 6637
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 4772
+      "score": 5037
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 3708
+      "score": 3865
     }
   ]
 }
