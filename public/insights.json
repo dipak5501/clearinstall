@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-10T17:21:59.151Z",
+  "updatedAt": "2026-12-10T20:28:56.981Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Real-Time Dependency Risk Alerts",
-  "summary": "Integrate public trend signals into ClearInstall to provide real-time alerts on potential security risks and dependency issues, ensuring users are informed before installation. Improve the user interface for better engagement and ease of use.",
+  "headline": "Enhance ClearInstall with Public Trend Signals",
+  "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI packages. This will improve user trust and security during the installation process.",
   "actions": [
-    "Implement a feature that analyzes public trend signals like package vulnerabilities and dependencies to flag risky installations early in the process.",
-    "Develop an intuitive dashboard that displays risk levels and potential issues, allowing users to make informed decisions about their installations.",
-    "Create a notification system that alerts users of critical updates or security patches for packages they are planning to install."
+    "[object Object]",
+    "[object Object]",
+    "[object Object]"
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 17047
+      "score": 17266
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 15398
+      "score": 15498
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7913
+      "score": 7929
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 6874
+      "score": 6909
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 5676
+      "score": 5725
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 4200
+      "score": 4460
     }
   ]
 }
