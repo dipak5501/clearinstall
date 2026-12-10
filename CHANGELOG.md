@@ -6921,3 +6921,21 @@ Signals:
 - nvdriver/nvdriver
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
+
+## 2026-12-10 — web-learn-2026-12-10T14
+
+Enhancing ClearInstall with Trend Signals
+
+By integrating public trend signals, ClearInstall can better predict and mitigate risks associated with npm/PyPI package installations. This will improve user trust and security in local-first development environments.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
