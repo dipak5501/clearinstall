@@ -6993,3 +6993,21 @@ Signals:
 - nvdriver/nvdriver
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
+
+## 2026-12-11 — web-learn-2026-12-11T02
+
+Enhance ClearInstall with Real-Time Dependency Risk Analysis
+
+By integrating real-time dependency risk analysis, ClearInstall can provide users with up-to-date security and compatibility information. This will help developers make informed decisions before running installations, ensuring a safer development environment.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
+- tiann/iDroid
