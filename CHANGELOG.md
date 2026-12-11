@@ -7101,3 +7101,21 @@ Signals:
 - tiann/iDroid
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
+
+## 2026-12-11 — web-learn-2026-12-11T21
+
+Enhance ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI packages, including potential security vulnerabilities and binding.gyp command issues. This will ensure a safer installation process for users.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
