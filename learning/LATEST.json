@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-11T08:56:37.723Z",
-  "featureId": "web-learn-2026-12-11T08",
+  "at": "2026-12-11T12:03:28.172Z",
+  "featureId": "web-learn-2026-12-11T12",
   "slug": "clearinstall",
   "idea": {
-    "headline": "Enhancing ClearInstall with Public Trend Signals",
-    "summary": "By integrating public trend signals, ClearInstall can better identify potential risks in local-first lockfile installations and improve the overall security audit process for npm/PyPI packages. This will help developers make informed decisions before running installs that may include binding.gyp command expansions.",
+    "headline": "Enhance ClearInstall with Public Trend Signals",
+    "summary": "Integrate real-time dependency analysis and risk assessment features to ClearInstall, leveraging public trend signals for improved security and reliability. Enhance user experience by providing detailed insights into potential vulnerabilities before installation, ensuring a safer development environment.",
     "actions": [
-      "Integrate real-time package vulnerability alerts from public repositories like GitHub to warn users about known issues with dependencies.",
-      "Develop a machine learning model to predict potential risks associated with binding.gyp commands based on historical data and current trends.",
-      "Create a community-driven feedback loop where developers can report suspicious or risky packages, which will be analyzed and integrated into the ClearInstall ri"
+      "Implement dynamic dependency analysis using public trend data to identify emerging risks associated with specific packages or libraries.",
+      "Develop a risk assessment dashboard that visualizes the potential impact of dependencies based on real-time signals from repositories like GitHub and npm.",
+      "Create an automated alert system that notifies users about critical updates, security patches, or known vulnerabilities in their project's dependencies."
     ]
   },
   "signals": [
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 17826
+      "score": 17986
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 15781
+      "score": 15858
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7014
+      "score": 7037
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 6092
+      "score": 6596
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 5994
+      "score": 6062
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4259
+      "score": 4284
     },
     {
       "source": "github_search",
       "title": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "score": 3732
+      "score": 3762
     },
     {
       "source": "github_search",
       "title": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "score": 3731
+      "score": 3750
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 3176
     },
     {
       "source": "github_search",
       "title": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
-      "score": 3102
+      "score": 3139
     },
     {
       "source": "github_search",
       "title": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
-      "score": 3010
+      "score": 3121
     },
     {
       "source": "github_search",
       "title": "ibelick/skills",
       "url": "https://github.com/ibelick/skills",
-      "score": 3004
-    },
-    {
-      "source": "github_search",
-      "title": "MiniMax-AI/MFlashKV",
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "score": 2932
+      "score": 3010
     }
   ]
 }
