@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-11T15:10:41.075Z",
+  "featureId": "web-learn-2026-12-11T15",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall for Secure and Transparent Installations",
+    "summary": "Utilize public trend signals to improve ClearInstall by integrating real-time security checks, enhancing user feedback mechanisms, and expanding support for additional package managers. These improvements will ensure users are informed about potential risks during installations before running them locally.",
+    "actions": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "score": 18153
+    },
+    {
+      "source": "github_search",
+      "title": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "score": 15939
+    },
+    {
+      "source": "github_search",
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 7146
+    },
+    {
+      "source": "github_search",
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 7059
+    },
+    {
+      "source": "github_search",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "score": 6130
+    },
+    {
+      "source": "github_search",
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "score": 4307
+    },
+    {
+      "source": "github_search",
+      "title": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "score": 3792
+    },
+    {
+      "source": "github_search",
+      "title": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "score": 3767
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 3759
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "score": 3251
+    },
+    {
+      "source": "github_search",
+      "title": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "score": 3223
+    },
+    {
+      "source": "github_search",
+      "title": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "score": 3021
+    }
+  ]
+}

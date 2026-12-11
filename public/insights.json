@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-11T12:03:28.172Z",
+  "updatedAt": "2026-12-11T15:10:41.075Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Public Trend Signals",
-  "summary": "Integrate real-time dependency analysis and risk assessment features to ClearInstall, leveraging public trend signals for improved security and reliability. Enhance user experience by providing detailed insights into potential vulnerabilities before installation, ensuring a safer development environment.",
+  "headline": "Enhance ClearInstall for Secure and Transparent Installations",
+  "summary": "Utilize public trend signals to improve ClearInstall by integrating real-time security checks, enhancing user feedback mechanisms, and expanding support for additional package managers. These improvements will ensure users are informed about potential risks during installations before running them locally.",
   "actions": [
-    "Implement dynamic dependency analysis using public trend data to identify emerging risks associated with specific packages or libraries.",
-    "Develop a risk assessment dashboard that visualizes the potential impact of dependencies based on real-time signals from repositories like GitHub and npm.",
-    "Create an automated alert system that notifies users about critical updates, security patches, or known vulnerabilities in their project's dependencies."
+    "[object Object]",
+    "[object Object]",
+    "[object Object]"
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 17986
+      "score": 18153
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 15858
-    },
-    {
-      "source": "github_search",
-      "title": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7037
+      "score": 15939
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 6596
+      "score": 7146
+    },
+    {
+      "source": "github_search",
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 7059
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 6062
+      "score": 6130
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4284
+      "score": 4307
     }
   ]
 }

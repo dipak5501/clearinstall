@@ -7065,3 +7065,21 @@ Signals:
 - mxhm11cr/WSM
 - tiann/iDroid
 - HKUDS/Game-Anything
+
+## 2026-12-11 — web-learn-2026-12-11T15
+
+Enhance ClearInstall for Secure and Transparent Installations
+
+Utilize public trend signals to improve ClearInstall by integrating real-time security checks, enhancing user feedback mechanisms, and expanding support for additional package managers. These improvements will ensure users are informed about potential risks during installations before running them locally.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
