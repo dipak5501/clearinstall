@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-11T02:42:26.167Z",
-  "featureId": "web-learn-2026-12-11T02",
+  "at": "2026-12-11T05:49:34.775Z",
+  "featureId": "web-learn-2026-12-11T05",
   "slug": "clearinstall",
   "idea": {
-    "headline": "Enhance ClearInstall with Real-Time Dependency Risk Analysis",
-    "summary": "By integrating real-time dependency risk analysis, ClearInstall can provide users with up-to-date security and compatibility information. This will help developers make informed decisions before running installations, ensuring a safer development environment.",
+    "headline": "Enhance ClearInstall with Trend Signals",
+    "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI package installations. This will help users avoid potential issues like binding.gyp command expansion before running installs.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 17552
+      "score": 17676
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 15649
+      "score": 15712
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 6961
+      "score": 6991
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 5856
+      "score": 5920
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 5116
+      "score": 5537
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4211
+      "score": 4236
     },
     {
       "source": "github_search",
       "title": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "score": 3700
+      "score": 3712
     },
     {
       "source": "github_search",
       "title": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "score": 3665
+      "score": 3690
     },
     {
       "source": "github_search",
       "title": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
-      "score": 3047
+      "score": 3080
     },
     {
       "source": "github_search",
       "title": "ibelick/skills",
       "url": "https://github.com/ibelick/skills",
-      "score": 2984
+      "score": 2994
     },
     {
       "source": "github_search",
       "title": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
-      "score": 2926
+      "score": 2967
     },
     {
       "source": "github_search",
       "title": "MiniMax-AI/MFlashKV",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "score": 2882
+      "score": 2907
     }
   ]
 }
