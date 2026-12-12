@@ -7119,3 +7119,21 @@ Signals:
 - tiann/iDroid
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
+
+## 2026-12-12 — web-learn-2026-12-12T00
+
+Enhance ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI packages, including binding.gyp command expansions. This will improve the overall security and reliability of local-first installations.
+
+Suggested actions:
+- Integrate real-time package audit data from popular repositories to detect potential vulnerabilities before installation.
+- Implement a machine learning model trained on historical data from projects like wrong-nebula/sculta and tiann/iDroid to predict risky dependencies and suggest 
+- Develop a feature that scans for binding.gyp files in npm packages, providing warnings or blocking installations of those with known risks.
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
