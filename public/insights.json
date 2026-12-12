@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-12T00:30:14.973Z",
+  "updatedAt": "2026-12-12T03:37:04.876Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Public Trend Signals",
-  "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI packages, including binding.gyp command expansions. This will improve the overall security and reliability of local-first installations.",
+  "headline": "Enhance ClearInstall with Real-Time Risk Assessment",
+  "summary": "Integrate public trend signals into ClearInstall to provide real-time risk assessments, improve binding.gyp command handling, and enhance user interface for better visibility of npm/PyPI install risks.",
   "actions": [
-    "Integrate real-time package audit data from popular repositories to detect potential vulnerabilities before installation.",
-    "Implement a machine learning model trained on historical data from projects like wrong-nebula/sculta and tiann/iDroid to predict risky dependencies and suggest ",
-    "Develop a feature that scans for binding.gyp files in npm packages, providing warnings or blocking installations of those with known risks."
+    "[object Object]",
+    "[object Object]",
+    "[object Object]"
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 18472
+      "score": 18564
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 16091
+      "score": 16151
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 8056
+      "score": 8317
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7100
+      "score": 7116
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 6217
+      "score": 6247
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 4962
+      "score": 5120
     }
   ]
 }
