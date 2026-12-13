@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-13T20:11:47.544Z",
+  "updatedAt": "2026-12-13T23:19:07.082Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Trend Signals",
-  "summary": "By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and provide more accurate insights before npm/PyPI installations. This will help users avoid potential issues related to binding.gyp command expansion and other risks.",
+  "headline": "Enhance ClearInstall with Public Trend Signals",
+  "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with third-party dependencies. This will help users make informed decisions before running installations, ensuring a safer local-first environment.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 23086
+      "score": 23359
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 16692
+      "score": 16730
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 11366
+      "score": 11467
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 7799
+      "score": 8049
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7309
+      "score": 7315
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 6986
+      "score": 7012
     }
   ]
 }
