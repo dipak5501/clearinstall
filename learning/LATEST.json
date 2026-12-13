@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-13T13:56:27.621Z",
-  "featureId": "web-learn-2026-12-13T13",
+  "at": "2026-12-13T17:04:41.975Z",
+  "featureId": "web-learn-2026-12-13T17",
   "slug": "clearinstall",
   "idea": {
-    "headline": "Enhance ClearInstall with Real-Time Dependency Risk Analysis",
-    "summary": "Integrate real-time dependency risk analysis to provide users with up-to-date security insights, enhance the user interface for better engagement, and implement machine learning models to predict potential vulnerabilities in dependencies.",
+    "headline": "Enhance ClearInstall with Public Trend Signals",
+    "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with package installations. This will improve user trust and security in local-first development environments.",
     "actions": [
-      "Implement a real-time API that fetches the latest security advisories from popular package managers like npm and PyPI, ensuring ClearInstall alerts users about ",
-      "Redesign the user interface to include interactive risk assessments for each dependency, providing clear visual indicators (such as color coding) to highlight p",
-      "Develop machine learning models that can predict potential vulnerabilities in dependencies based on historical data and current trends, allowing ClearInstall to"
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
     ]
   },
   "signals": [
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 22217
+      "score": 22752
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 16613
+      "score": 16670
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 10992
-    },
-    {
-      "source": "github_search",
-      "title": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7273
+      "score": 11235
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 7107
+      "score": 7475
+    },
+    {
+      "source": "github_search",
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 7291
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 6851
+      "score": 6935
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 6071
+      "score": 6120
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4495
+      "score": 4499
     },
     {
       "source": "github_search",
       "title": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "score": 3885
+      "score": 3893
     },
     {
       "source": "github_search",
       "title": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
-      "score": 3717
+      "score": 3745
     },
     {
       "source": "github_search",
       "title": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
-      "score": 3473
+      "score": 3472
     },
     {
       "source": "github_search",
       "title": "ibelick/skills",
       "url": "https://github.com/ibelick/skills",
-      "score": 3118
+      "score": 3141
     }
   ]
 }
