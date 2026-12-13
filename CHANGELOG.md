@@ -7371,3 +7371,21 @@ Signals:
 - tiann/iDroid
 - skuza-oss/vodka
 - mxhm11cr/WSM
+
+## 2026-12-13 — web-learn-2026-12-13T20
+
+Enhance ClearInstall with Trend Signals
+
+By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and provide more accurate insights before npm/PyPI installations. This will help users avoid potential issues related to binding.gyp command expansion and other risks.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- skuza-oss/vodka
+- mxhm11cr/WSM
