@@ -7317,3 +7317,21 @@ Signals:
 - tiann/iDroid
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
+
+## 2026-12-13 — web-learn-2026-12-13T10
+
+Enhance ClearInstall with Real-Time Dependency Analysis
+
+Integrate real-time dependency analysis to detect potential risks early in the development lifecycle, improve user experience by providing instant feedback on package safety, and expand support for additional package managers like Go and Ruby.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- mxhm11cr/WSM
+- skuza-oss/vodka

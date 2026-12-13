@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Real-Time Dependency Analysis
 
-Integrate real-time dependency analysis to detect potential issues early in the development process, improve security checks for binding.gyp files, and offer customizable risk thresholds based on project needs.
+Integrate real-time dependency analysis to detect potential risks early in the development lifecycle, improve user experience by providing instant feedback on package safety, and expand support for additional package managers like Go and Ruby.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
