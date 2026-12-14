@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-13T23:19:07.082Z",
-  "featureId": "web-learn-2026-12-13T23",
+  "at": "2026-12-14T02:26:16.410Z",
+  "featureId": "web-learn-2026-12-14T02",
   "slug": "clearinstall",
   "idea": {
     "headline": "Enhance ClearInstall with Public Trend Signals",
-    "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with third-party dependencies. This will help users make informed decisions before running installations, ensuring a safer local-first environment.",
+    "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI packages, including potential command expansions like binding.gyp, to ensure a safer installation process for users.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,61 +16,61 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 23359
+      "score": 23697
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 16730
+      "score": 16762
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 11467
+      "score": 11637
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 8049
+      "score": 8296
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7315
+      "score": 7329
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 7012
+      "score": 7060
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 6191
+      "score": 6293
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4510
+      "score": 4520
     },
     {
       "source": "github_search",
       "title": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "score": 3903
+      "score": 3910
     },
     {
       "source": "github_search",
       "title": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
-      "score": 3773
+      "score": 3783
     },
     {
       "source": "github_search",
@@ -80,9 +80,9 @@
     },
     {
       "source": "github_search",
-      "title": "ibelick/skills",
-      "url": "https://github.com/ibelick/skills",
-      "score": 3157
+      "title": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "score": 3153
     }
   ]
 }
