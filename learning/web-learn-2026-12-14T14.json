@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-14T14:55:09.079Z",
+  "featureId": "web-learn-2026-12-14T14",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Real-Time Dependency Analysis",
+    "summary": "Integrate real-time dependency analysis to detect potential risks early, improve user experience by providing instant feedback on installation surface, and expand support for additional package managers like pip.",
+    "actions": [
+      "Implement a real-time dependency analysis feature that scans for known vulnerabilities in npm and PyPI packages before the install process begins, ensuring user",
+      "Develop an improved user interface that provides instant feedback during the installation process, highlighting which dependencies are being installed and their",
+      "Expand ClearInstall's support for additional package managers such as pip (Python), allowing it to audit a wider range of projects and improving its utility acr"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "score": 25514
+    },
+    {
+      "source": "github_search",
+      "title": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "score": 16888
+    },
+    {
+      "source": "github_search",
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 12605
+    },
+    {
+      "source": "github_search",
+      "title": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "score": 9224
+    },
+    {
+      "source": "github_search",
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 7410
+    },
+    {
+      "source": "github_search",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "score": 7280
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 6563
+    },
+    {
+      "source": "github_search",
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "score": 4550
+    },
+    {
+      "source": "github_search",
+      "title": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "score": 3961
+    },
+    {
+      "source": "github_search",
+      "title": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "score": 3943
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "score": 3871
+    },
+    {
+      "source": "github_search",
+      "title": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "score": 3469
+    }
+  ]
+}

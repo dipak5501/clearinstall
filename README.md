@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Real-Time Dependency Analysis
 
-Integrate real-time dependency analysis to detect potential issues early, improve user experience by providing immediate feedback on package risks, and expand support for additional package managers like pip.
+Integrate real-time dependency analysis to detect potential risks early, improve user experience by providing instant feedback on installation surface, and expand support for additional package managers like pip.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
