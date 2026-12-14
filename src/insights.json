@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-14T14:55:09.079Z",
+  "updatedAt": "2026-12-14T18:01:19.044Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Real-Time Dependency Analysis",
-  "summary": "Integrate real-time dependency analysis to detect potential risks early, improve user experience by providing instant feedback on installation surface, and expand support for additional package managers like pip.",
+  "headline": "Enhance ClearInstall with Trend Signals",
+  "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI package installations. This will help users avoid potential issues like command expansion in binding.gyp files before running the install process.",
   "actions": [
-    "Implement a real-time dependency analysis feature that scans for known vulnerabilities in npm and PyPI packages before the install process begins, ensuring user",
-    "Develop an improved user interface that provides instant feedback during the installation process, highlighting which dependencies are being installed and their",
-    "Expand ClearInstall's support for additional package managers such as pip (Python), allowing it to audit a wider range of projects and improving its utility acr"
+    "[object Object]",
+    "[object Object]",
+    "[object Object]"
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 25514
+      "score": 25857
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 16888
+      "score": 16926
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 12605
+      "score": 12792
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 9224
+      "score": 9549
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7410
+      "score": 7427
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 7280
+      "score": 7325
     }
   ]
 }
