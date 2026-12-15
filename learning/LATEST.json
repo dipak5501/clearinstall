@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-15T18:58:59.316Z",
-  "featureId": "web-learn-2026-12-15T18",
+  "at": "2026-12-15T22:06:41.329Z",
+  "featureId": "web-learn-2026-12-15T22",
   "slug": "clearinstall",
   "idea": {
-    "headline": "Enhance ClearInstall with Public Trend Signals",
-    "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI packages. This will help users avoid potential issues like binding.gyp command expansion before installation.",
+    "headline": "Enhance ClearInstall for Secure and Transparent Dependency Management",
+    "summary": "By integrating real-time security checks, enhanced dependency tracking, and user-friendly interface improvements, ClearInstall can significantly reduce the risk of malicious code execution during local-first installations. This will ensure users have a safer and more transparent experience when managing their npm/PyPI packages.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,61 +16,61 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 28015
+      "score": 28174
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 13845
+      "score": 13910
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 11183
+      "score": 11347
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 7712
+      "score": 7732
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7527
-    },
-    {
-      "source": "github_search",
-      "title": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 6960
+      "score": 7532
     },
     {
       "source": "github_search",
       "title": "LewisOrton/tailremote",
       "url": "https://github.com/LewisOrton/tailremote",
-      "score": 6792
+      "score": 7012
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 6991
     },
     {
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 4838
+      "score": 5856
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4622
+      "score": 4625
     },
     {
       "source": "github_search",
       "title": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
-      "score": 3973
+      "score": 3984
     },
     {
       "source": "github_search",
@@ -82,7 +82,7 @@
       "source": "github_search",
       "title": "anshpay/simbox",
       "url": "https://github.com/anshpay/simbox",
-      "score": 3431
+      "score": 3462
     }
   ]
 }
