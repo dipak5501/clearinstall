@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-15T15:51:48.283Z",
-  "featureId": "web-learn-2026-12-15T15",
+  "at": "2026-12-15T18:58:59.316Z",
+  "featureId": "web-learn-2026-12-15T18",
   "slug": "clearinstall",
   "idea": {
     "headline": "Enhance ClearInstall with Public Trend Signals",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 27747
-    },
-    {
-      "source": "github_search",
-      "title": "larpcity/larp",
-      "url": "https://github.com/larpcity/larp",
-      "score": 17096
+      "score": 28015
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 13740
+      "score": 13845
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 10951
+      "score": 11183
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 7665
+      "score": 7712
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7518
+      "score": 7527
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 6920
+      "score": 6960
     },
     {
       "source": "github_search",
       "title": "LewisOrton/tailremote",
       "url": "https://github.com/LewisOrton/tailremote",
-      "score": 6519
-    },
-    {
-      "source": "github_search",
-      "title": "RitOnchain/awesome-claude-trading",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4616
-    },
-    {
-      "source": "github_search",
-      "title": "51bodila/quant-trading-math",
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "score": 3961
+      "score": 6792
     },
     {
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 3502
+      "score": 4838
+    },
+    {
+      "source": "github_search",
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "score": 4622
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "score": 3973
     },
     {
       "source": "github_search",
       "title": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
       "score": 3475
+    },
+    {
+      "source": "github_search",
+      "title": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "score": 3431
     }
   ]
 }
