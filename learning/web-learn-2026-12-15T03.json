@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-15T03:23:21.211Z",
+  "featureId": "web-learn-2026-12-15T03",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Public Trend Signals",
+    "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI packages. This will help users avoid potential issues like binding.gyp command expansion before installation.",
+    "actions": [
+      "Integrate real-time package dependency analysis to detect potential risks early in the development process.",
+      "Implement a risk assessment dashboard that visualizes trending threats related to specific libraries or frameworks used by ClearInstall's users.",
+      "Develop a feature that alerts users to public trends and vulnerabilities, such as those identified in projects like wrong-nebula/sculta and skuza-oss/vodka."
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "score": 26458
+    },
+    {
+      "source": "github_search",
+      "title": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "score": 17008
+    },
+    {
+      "source": "github_search",
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 13118
+    },
+    {
+      "source": "github_search",
+      "title": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "score": 10127
+    },
+    {
+      "source": "github_search",
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 7466
+    },
+    {
+      "source": "github_search",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "score": 7419
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 6684
+    },
+    {
+      "source": "github_search",
+      "title": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "score": 5383
+    },
+    {
+      "source": "github_search",
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "score": 4592
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "score": 3897
+    },
+    {
+      "source": "github_search",
+      "title": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "score": 3469
+    },
+    {
+      "source": "github_search",
+      "title": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "score": 3362
+    }
+  ]
+}

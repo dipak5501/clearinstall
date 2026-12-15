@@ -7551,3 +7551,21 @@ Signals:
 - tiann/iDroid
 - skuza-oss/vodka
 - mxhm11cr/WSM
+
+## 2026-12-15 — web-learn-2026-12-15T03
+
+Enhance ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI packages. This will help users avoid potential issues like binding.gyp command expansion before installation.
+
+Suggested actions:
+- Integrate real-time package dependency analysis to detect potential risks early in the development process.
+- Implement a risk assessment dashboard that visualizes trending threats related to specific libraries or frameworks used by ClearInstall's users.
+- Develop a feature that alerts users to public trends and vulnerabilities, such as those identified in projects like wrong-nebula/sculta and skuza-oss/vodka.
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- skuza-oss/vodka
+- mxhm11cr/WSM
