@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Public Trend Signals
 
-By integrating public trend signals, ClearInstall can improve its risk assessment capabilities for npm and PyPI packages. This will help users identify potential issues early in the installation process, including binding.gyp command expansion risks.
+Integrate real-time dependency analysis and security checks to improve ClearInstall's risk assessment capabilities, ensuring users are informed about potential vulnerabilities before installation. Leverage machine learning models for predictive analytics on package risks, enhancing the user experience by providing proactive insights.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
