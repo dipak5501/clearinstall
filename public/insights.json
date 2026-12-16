@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T22:06:41.329Z",
+  "updatedAt": "2026-12-16T01:14:13.724Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall for Secure and Transparent Dependency Management",
-  "summary": "By integrating real-time security checks, enhanced dependency tracking, and user-friendly interface improvements, ClearInstall can significantly reduce the risk of malicious code execution during local-first installations. This will ensure users have a safer and more transparent experience when managing their npm/PyPI packages.",
+  "headline": "Enhance ClearInstall with Public Trend Signals",
+  "summary": "By integrating public trend signals, ClearInstall can improve its risk assessment capabilities for npm and PyPI packages. This will help users identify potential issues early in the installation process, including binding.gyp command expansion risks.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -11,39 +11,39 @@
   "signals": [
     {
       "source": "github_search",
-      "title": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "score": 28174
-    },
-    {
-      "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 13910
+      "score": 13996
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 11347
+      "score": 11469
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 7732
+      "score": 7773
     },
     {
       "source": "github_search",
-      "title": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7532
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 7008
     },
     {
       "source": "github_search",
-      "title": "LewisOrton/tailremote",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "score": 7012
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 6867
+    },
+    {
+      "source": "github_search",
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "score": 4630
     }
   ]
 }
