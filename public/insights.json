@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-16T13:44:53.260Z",
+  "updatedAt": "2026-12-16T16:52:21.336Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Public Trend Signals",
-  "summary": "By integrating features from popular projects like iDroid and Game-Anything, ClearInstall can improve its lockfile auditing capabilities and expand support for diverse package managers. This will make it more versatile and user-friendly.",
+  "headline": "Enhance ClearInstall with Real-Time Dependency Analysis",
+  "summary": "Integrate real-time dependency analysis to provide up-to-date security insights, expand command expansion checks for modern build systems, and introduce a user-friendly dashboard for risk assessment.",
   "actions": [
-    "Integrate real-time dependency analysis similar to iDroid's approach to provide up-to-date security and vulnerability information.",
-    "Add support for additional package managers, such as Go or Rust, inspired by the diverse ecosystem seen in projects like Game-Anything.",
-    "Implement advanced binding.gyp command expansion checks based on community feedback and best practices from projects like all-uncensored-ai."
+    "[object Object]",
+    "[object Object]",
+    "[object Object]"
   ],
   "signals": [
     {
       "source": "github_search",
-      "title": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "score": 14475
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 15995
     },
     {
       "source": "github_search",
-      "title": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "score": 14048
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 14598
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 11987
+      "score": 12166
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 7973
+      "score": 8002
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 7092
+      "score": 7115
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4657
+      "score": 4664
     }
   ]
 }
