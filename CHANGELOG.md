@@ -7731,3 +7731,21 @@ Signals:
 - walidboulanouar/freefall
 - HKUDS/Game-Anything
 - 51bodila/all-uncensored-ai
+
+## 2026-12-16 — web-learn-2026-12-16T10
+
+Enhance ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI dependencies. This improvement will help users ensure their local-first lockfile is secure before installation.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- tiann/iDroid
+- walidboulanouar/freefall
+- skuza-oss/vodka
+- HKUDS/Game-Anything
+- 51bodila/all-uncensored-ai
