@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Public Trend Signals
 
-By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI dependencies. This improvement will help users ensure their local-first lockfile is secure before installation.
+By integrating features from popular projects like iDroid and Game-Anything, ClearInstall can improve its lockfile auditing capabilities and expand support for diverse package managers. This will make it more versatile and user-friendly.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
