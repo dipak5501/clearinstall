@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-17T17:52:09.431Z",
+  "featureId": "web-learn-2026-12-17T17",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Real-Time Dependency Analysis",
+    "summary": "Integrate real-time dependency analysis to provide up-to-date security insights, improve user interface for better accessibility, and implement automated risk mitigation strategies to protect local-first installations.",
+    "actions": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 24538
+    },
+    {
+      "source": "github_search",
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 15351
+    },
+    {
+      "source": "github_search",
+      "title": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "score": 13083
+    },
+    {
+      "source": "github_search",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "score": 8196
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 7340
+    },
+    {
+      "source": "github_search",
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "score": 4693
+    },
+    {
+      "source": "github_search",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 4517
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "score": 4066
+    },
+    {
+      "source": "hackernews",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "score": 3748
+    },
+    {
+      "source": "github_search",
+      "title": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "score": 3718
+    },
+    {
+      "source": "github_search",
+      "title": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "score": 3617
+    },
+    {
+      "source": "github_search",
+      "title": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "score": 3606
+    }
+  ]
+}
