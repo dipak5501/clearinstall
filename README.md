@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Real-Time Dependency Risk Alerts
+**Latest:** Enhance ClearInstall with Real-Time Dependency Risk Analysis
 
-Integrate real-time dependency risk alerts to provide up-to-date security information. Incorporate AI-driven analysis for complex dependencies, and streamline the user interface for easier navigation.
+Integrate real-time dependency risk analysis to provide up-to-date security and compliance checks, expand the audit scope to include dynamic dependencies like binding.gyp files, and leverage machine learning for predictive insights on potential issues before installation.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
