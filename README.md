@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Real-Time Dependency Analysis
 
-Utilize public trend signals to improve ClearInstall's dependency analysis capabilities, ensuring users are aware of potential risks before installation. Integrate real-time updates for binding.gyp command expansion and enhance the lockfile audit process.
+Integrate real-time dependency analysis to detect potential issues early, improve user experience by providing immediate feedback on package risks, and streamline the installation process for enhanced security.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
