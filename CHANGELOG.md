@@ -7875,3 +7875,21 @@ Signals:
 - skuza-oss/vodka
 - HKUDS/Game-Anything
 - 51bodila/all-uncensored-ai
+
+## 2026-12-17 — web-learn-2026-12-17T11
+
+Enhance ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can better assess and mitigate risks associated with npm/PyPI packages. This improvement will ensure users are aware of potential issues before installation, enhancing the security and reliability of their local-first projects.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- tiann/iDroid
+- skuza-oss/vodka
+- HKUDS/Game-Anything
+- 51bodila/all-uncensored-ai
