@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall for Risk Management
+**Latest:** Enhance ClearInstall with Real-Time Risk Assessment
 
-Integrate real-time security updates, expand dependency analysis to include third-party libraries, and implement a user-friendly interface for better accessibility.
+Integrate real-time risk assessment features to predict potential issues before installation, improve user experience by providing detailed binding.gyp command insights, and leverage AI-driven security checks for enhanced protection.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
