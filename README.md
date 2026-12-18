@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Public Trend Signals
 
-Integrate real-time dependency analysis and risk assessment tools to improve ClearInstall's local-first lockfile auditing, ensuring secure package installations. Leverage community feedback for better user experience and integration of emerging technologies like AI-driven security checks.
+By integrating public trend signals, ClearInstall can now offer more comprehensive security checks and real-time updates. This will help users mitigate risks associated with package dependencies before installation.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
