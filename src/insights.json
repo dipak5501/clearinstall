@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T13:41:52.797Z",
+  "updatedAt": "2026-12-19T16:49:53.581Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Public Trend Signals",
-  "summary": "By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help users make more informed decisions about package installations before running them locally.",
+  "headline": "Enhance ClearInstall with Cutting-Edge Features",
+  "summary": "Integrate real-time dependency analysis and risk assessment tools to improve ClearInstall's local-first lockfile and install-surface auditing capabilities, ensuring secure and efficient package installations.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 32511
-    },
-    {
-      "source": "github_search",
-      "title": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "score": 16744
+      "score": 33024
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 16486
+      "score": 18390
+    },
+    {
+      "source": "github_search",
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 16893
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 14507
+      "score": 14660
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 8478
+      "score": 8500
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 8070
+      "score": 8108
     }
   ]
 }
