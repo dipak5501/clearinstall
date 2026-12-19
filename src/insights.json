@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-19T04:17:53.463Z",
+  "updatedAt": "2026-12-19T07:25:51.242Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Real-Time Dependency Analysis",
-  "summary": "Integrate real-time dependency analysis to provide up-to-date security insights, expand command expansion detection for npm and PyPI packages, and introduce a user-friendly dashboard for risk assessment.",
+  "headline": "Enhance ClearInstall with Real-Time Dependency Risk Assessment",
+  "summary": "Integrate real-time dependency risk assessments to provide users with the latest security and compatibility insights. Incorporate AI-driven analysis for binding.gyp command expansion risks, and expand the lockfile audit capabilities to include more package managers like Cargo.",
   "actions": [
-    "[object Object]",
-    "[object Object]",
-    "[object Object]"
+    "Implement an API that fetches real-time data from public vulnerability databases to alert users about potential risks in their dependencies.",
+    "Develop a machine learning model specifically trained on binding.gyp files to predict and flag risky commands before installation.",
+    "Expand the app’s support for additional package managers such as Cargo, ensuring comprehensive coverage across different development ecosystems."
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 31087
+      "score": 31532
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 16373
+      "score": 16498
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 14155
+      "score": 14247
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 10790
+      "score": 12708
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 8406
+      "score": 8422
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 7975
+      "score": 8003
     }
   ]
 }
