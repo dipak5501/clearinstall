@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Cutting-Edge Features
 
-Integrate real-time dependency analysis and risk assessment tools to improve ClearInstall's local-first lockfile and install-surface auditing capabilities, ensuring secure and efficient package installations.
+Integrate real-time dependency analysis and risk assessment tools to improve ClearInstall's local-first lockfile and install-surface auditing. Leverage AI-driven insights for enhanced security and performance.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
