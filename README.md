@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Cutting-Edge Features
+**Latest:** Enhance ClearInstall with Cutting-Edge Security Features
 
-Integrate real-time dependency analysis and risk assessment tools to improve ClearInstall's local-first lockfile and install-surface auditing. Leverage AI-driven insights for enhanced security and performance.
+By integrating public trend signals, ClearInstall can improve its security and risk assessment capabilities. This will ensure users have a safer development environment by identifying potential vulnerabilities early in the installation process.
 
 See `learning/LATEST.json` and `public/insights.json`.
 

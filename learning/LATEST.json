@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-19T19:58:14.817Z",
-  "featureId": "web-learn-2026-12-19T19",
+  "at": "2026-12-19T23:06:31.024Z",
+  "featureId": "web-learn-2026-12-19T23",
   "slug": "clearinstall",
   "idea": {
-    "headline": "Enhance ClearInstall with Cutting-Edge Features",
-    "summary": "Integrate real-time dependency analysis and risk assessment tools to improve ClearInstall's local-first lockfile and install-surface auditing. Leverage AI-driven insights for enhanced security and performance.",
+    "headline": "Enhance ClearInstall with Cutting-Edge Security Features",
+    "summary": "By integrating public trend signals, ClearInstall can improve its security and risk assessment capabilities. This will ensure users have a safer development environment by identifying potential vulnerabilities early in the installation process.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,61 +16,61 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 33448
+      "score": 33690
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 19723
+      "score": 20610
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 16970
+      "score": 17022
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 14845
+      "score": 14959
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 8519
+      "score": 8535
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 8123
+      "score": 8139
     },
     {
       "source": "github_search",
       "title": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 6131
+      "score": 6172
     },
     {
       "source": "github_search",
       "title": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "score": 5400
+      "score": 5415
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 4899
+      "score": 5267
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4733
+      "score": 4736
     },
     {
       "source": "github_search",
@@ -82,7 +82,7 @@
       "source": "github_search",
       "title": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
-      "score": 3961
+      "score": 4074
     }
   ]
 }
