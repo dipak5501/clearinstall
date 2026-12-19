@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-19T01:09:43.330Z",
+  "updatedAt": "2026-12-19T04:17:53.463Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Real-Time Dependency Risk Analysis",
-  "summary": "Integrate real-time dependency risk analysis into ClearInstall to provide users with up-to-date security and compatibility information. Leverage public trend signals for improved accuracy and relevance of the audit process, ensuring that users are informed about potential risks before installation.",
+  "headline": "Enhance ClearInstall with Real-Time Dependency Analysis",
+  "summary": "Integrate real-time dependency analysis to provide up-to-date security insights, expand command expansion detection for npm and PyPI packages, and introduce a user-friendly dashboard for risk assessment.",
   "actions": [
-    "Implement a feature that uses public GitHub repositories like walidboulanouar/freefall to monitor real-time updates on dependency vulnerabilities and alert user",
-    "Integrate tiann/iDroid's trend signals for Android-specific package security checks, especially relevant for cross-platform applications using native bindings.",
-    "Utilize skuza-oss/vodka’s data streams to continuously update the binding.gyp command expansion analysis, ensuring that all potential risks are identified and m"
+    "[object Object]",
+    "[object Object]",
+    "[object Object]"
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 30679
+      "score": 31087
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 16276
+      "score": 16373
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 14107
+      "score": 14155
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 8736
+      "score": 10790
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 8386
+      "score": 8406
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 7945
+      "score": 7975
     }
   ]
 }
