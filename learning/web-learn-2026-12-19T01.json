@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-19T01:09:43.330Z",
+  "featureId": "web-learn-2026-12-19T01",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Real-Time Dependency Risk Analysis",
+    "summary": "Integrate real-time dependency risk analysis into ClearInstall to provide users with up-to-date security and compatibility information. Leverage public trend signals for improved accuracy and relevance of the audit process, ensuring that users are informed about potential risks before installation.",
+    "actions": [
+      "Implement a feature that uses public GitHub repositories like walidboulanouar/freefall to monitor real-time updates on dependency vulnerabilities and alert user",
+      "Integrate tiann/iDroid's trend signals for Android-specific package security checks, especially relevant for cross-platform applications using native bindings.",
+      "Utilize skuza-oss/vodka’s data streams to continuously update the binding.gyp command expansion analysis, ensuring that all potential risks are identified and m"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 30679
+    },
+    {
+      "source": "github_search",
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 16276
+    },
+    {
+      "source": "github_search",
+      "title": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "score": 14107
+    },
+    {
+      "source": "github_search",
+      "title": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 8736
+    },
+    {
+      "source": "github_search",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "score": 8386
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 7945
+    },
+    {
+      "source": "github_search",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 5690
+    },
+    {
+      "source": "github_search",
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "score": 4720
+    },
+    {
+      "source": "github_search",
+      "title": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "score": 4704
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "score": 4095
+    },
+    {
+      "source": "github_search",
+      "title": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "score": 3676
+    },
+    {
+      "source": "github_search",
+      "title": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "score": 3653
+    }
+  ]
+}
