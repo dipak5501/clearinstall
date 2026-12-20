@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Public Trend Signals
 
-Integrate real-time risk assessment tools and user feedback mechanisms to improve the accuracy of dependency audits. Leverage AI-driven insights for enhanced security checks, especially focusing on binding.gyp command expansions. Implement a community-driven issue tracking system for faster resolution of vulnerabilities.
+Integrate real-time risk assessment tools to improve the accuracy of dependency analysis and binding.gyp command expansion, ensuring safer local-first installations. Leverage AI-driven insights for better package security checks.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
