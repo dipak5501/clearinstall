@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T02:14:33.808Z",
+  "updatedAt": "2026-12-20T05:23:02.600Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Modern Security Features",
-  "summary": "Integrate real-time threat intelligence, expand dependency analysis to include more package managers, and implement a user-friendly interface for risk assessment.",
+  "headline": "Enhance ClearInstall with Public Trend Signals",
+  "summary": "Integrate real-time risk assessment tools and user feedback mechanisms to improve the accuracy of dependency audits. Leverage AI-driven insights for enhanced security checks, especially focusing on binding.gyp command expansions. Implement a community-driven issue tracking system for faster resolution of vulnerabilities.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 33935
+      "score": 34240
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 21240
+      "score": 21831
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 17097
+      "score": 17187
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 8149
+      "score": 8160
     },
     {
       "source": "github_search",
       "title": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 6214
+      "score": 6264
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 5591
+      "score": 5938
     }
   ]
 }
