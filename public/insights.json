@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T23:06:31.024Z",
+  "updatedAt": "2026-12-20T02:14:33.808Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Cutting-Edge Security Features",
-  "summary": "By integrating public trend signals, ClearInstall can improve its security and risk assessment capabilities. This will ensure users have a safer development environment by identifying potential vulnerabilities early in the installation process.",
+  "headline": "Enhance ClearInstall with Modern Security Features",
+  "summary": "Integrate real-time threat intelligence, expand dependency analysis to include more package managers, and implement a user-friendly interface for risk assessment.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 33690
+      "score": 33935
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 20610
+      "score": 21240
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 17022
-    },
-    {
-      "source": "github_search",
-      "title": "skuza-oss/vodka",
-      "url": "https://github.com/skuza-oss/vodka",
-      "score": 14959
-    },
-    {
-      "source": "github_search",
-      "title": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 8535
+      "score": 17097
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 8139
+      "score": 8149
+    },
+    {
+      "source": "github_search",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 6214
+    },
+    {
+      "source": "github_search",
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "score": 5591
     }
   ]
 }
