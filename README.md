@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Real-Time Risk Assessment
+**Latest:** Enhance ClearInstall with Modern Security Features
 
-Integrate real-time risk assessment features to ClearInstall, leveraging public trend signals for improved security and user trust. Enhance the existing npm/PyPI audit capabilities by incorporating machine learning models from recent projects like freefall and rattle.
+Integrate real-time threat intelligence from freefall and rattle to alert users of potential vulnerabilities. Incorporate dependency graph analysis from iDroid to identify risky packages early in the installation process. Implement a secure binding.gyp command expansion mechanism inspired by NoModem to prevent malicious code execution.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
