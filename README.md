@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Modern Security Features
+**Latest:** Enhance ClearInstall with Public Trend Signals
 
-Integrate real-time threat intelligence from freefall and rattle to alert users of potential vulnerabilities. Incorporate dependency graph analysis from iDroid to identify risky packages early in the installation process. Implement a secure binding.gyp command expansion mechanism inspired by NoModem to prevent malicious code execution.
+By integrating public trend signals, ClearInstall can better identify potential risks and vulnerabilities in local-first lockfile installations. This will help users make informed decisions before running the install command.
 
 See `learning/LATEST.json` and `public/insights.json`.
 

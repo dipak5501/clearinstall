@@ -8325,3 +8325,21 @@ Signals:
 - tiann/iDroid
 - the-shop/mitnc
 - 51bodila/all-uncensored-ai
+
+## 2026-12-20 — web-learn-2026-12-20T17
+
+Enhance ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can better identify potential risks and vulnerabilities in local-first lockfile installations. This will help users make informed decisions before running the install command.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- tiann/iDroid
+- the-shop/mitnc
+- 51bodila/all-uncensored-ai
