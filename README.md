@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Public Trend Signals
+**Latest:** Enhance ClearInstall with Cutting-Edge Security Features
 
-By integrating public trend signals, ClearInstall can better identify potential risks and vulnerabilities in local-first lockfile installations. This will help users make informed decisions before running the install command.
+Integrate real-time threat intelligence from freefall to detect potential vulnerabilities, incorporate AI-driven risk assessment tools like rattle for enhanced security, and ensure compliance with evolving standards through iDroid's audit capabilities.
 
 See `learning/LATEST.json` and `public/insights.json`.
 

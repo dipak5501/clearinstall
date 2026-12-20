@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-20T17:53:41.681Z",
+  "updatedAt": "2026-12-20T21:01:05.571Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Public Trend Signals",
-  "summary": "By integrating public trend signals, ClearInstall can better identify potential risks and vulnerabilities in local-first lockfile installations. This will help users make informed decisions before running the install command.",
+  "headline": "Enhance ClearInstall with Cutting-Edge Security Features",
+  "summary": "Integrate real-time threat intelligence from freefall to detect potential vulnerabilities, incorporate AI-driven risk assessment tools like rattle for enhanced security, and ensure compliance with evolving standards through iDroid's audit capabilities.",
   "actions": [
-    "[object Object]",
-    "[object Object]",
-    "[object Object]"
+    "Integrate walidboulanouar/freefall to fetch the latest threat intelligence databases and automatically flag any known malicious or risky packages before install",
+    "Implement anthropics/rattle to perform dynamic risk assessments during the install process, leveraging AI for more accurate and proactive security checks, espec",
+    "Utilize tiann/iDroid's audit features to regularly scan installed dependencies for compliance with best practices and security standards, ensuring that ClearIns"
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 35666
+      "score": 35890
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 24740
+      "score": 25237
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 17589
+      "score": 17634
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 10486
+      "score": 11430
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 8231
+      "score": 8240
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 7166
+      "score": 7392
     }
   ]
 }
