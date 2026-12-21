@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Cutting-Edge Features
+**Latest:** Enhance ClearInstall with Modern Security Features
 
-Integrate real-time dependency analysis and risk assessment, incorporate AI-driven security checks for npm/PyPI packages, and enhance the user interface to provide a more intuitive experience.
+Integrate real-time threat intelligence and binding.gyp command validation to improve security. Incorporate user feedback mechanisms for continuous improvement. Implement a more intuitive UI for better usability.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
