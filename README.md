@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Cutting-Edge Security Features
+**Latest:** Enhance ClearInstall with Modern Security Features
 
-Integrate real-time threat intelligence from freefall to detect potential vulnerabilities, incorporate AI-driven risk assessment tools like rattle for enhanced security, and ensure compliance with evolving standards through iDroid's audit capabilities.
+Integrate real-time threat intelligence and binding.gyp command validation to improve ClearInstall's risk assessment capabilities, ensuring safer local-first installations. Implement machine learning models for predictive analysis of potential vulnerabilities.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
