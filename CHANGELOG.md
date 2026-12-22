@@ -8559,3 +8559,21 @@ Signals:
 - the-shop/mitnc
 - tiann/iDroid
 - jonathanmuller/NoModem
+
+## 2026-12-22 — web-learn-2026-12-22T10
+
+Enhancing ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can enhance its security and functionality. This will help users identify potential risks in their local-first lockfile installations before execution.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- tiann/iDroid
+- jonathanmuller/NoModem
