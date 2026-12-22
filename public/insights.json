@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T22:06:38.439Z",
+  "updatedAt": "2026-12-22T01:15:00.397Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Cutting-Edge Features",
-  "summary": "Integrate real-time dependency analysis, AI-driven risk assessment, and advanced binding.gyp command handling to boost ClearInstall's effectiveness in identifying and mitigating installation risks.",
+  "headline": "Enhancing ClearInstall with Public Trend Signals",
+  "summary": "By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help users make informed decisions about package installations before running them locally.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 38406
+      "score": 38554
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 29382
+      "score": 29761
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 19291
+      "score": 19574
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 18217
+      "score": 18270
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 9398
+      "score": 9558
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 8344
+      "score": 8353
     }
   ]
 }
