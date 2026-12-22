@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Real-Time Dependency Risk Assessment
+**Latest:** Enhance ClearInstall with AI-driven Risk Assessment
 
-Integrate real-time dependency risk assessment to provide up-to-date security insights, expand the audit scope to include Python package dependencies, and implement a user-friendly interface for easier navigation of install-surface risks.
+Integrate advanced risk assessment capabilities into ClearInstall using machine learning models to provide more accurate and real-time insights. Leverage natural language processing (NLP) for better understanding of package descriptions, and utilize historical data to predict potential issues before installation.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
