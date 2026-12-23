@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-23T08:40:37.576Z",
+  "featureId": "web-learn-2026-12-23T08",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Cutting-Edge Security Features",
+    "summary": "Integrate real-time threat intelligence from freefall and rattle to dynamically assess risks. Incorporate advanced dependency analysis tools like mitnc for enhanced security checks. Leverage NoModem’s techniques to prevent unauthorized network connections during installations.",
+    "actions": [
+      "Implement real-time risk assessment using walidboulanouar/freefall to identify potential vulnerabilities before installation.",
+      "Integrate anthropics/rattle for dynamic dependency analysis, ensuring that all dependencies are secure and up-to-date.",
+      "Adopt jonathanmuller/NoModem’s network isolation features to prevent any unauthorized network activity during the install process."
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 40791
+    },
+    {
+      "source": "github_search",
+      "title": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 31852
+    },
+    {
+      "source": "github_search",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 22648
+    },
+    {
+      "source": "github_search",
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "score": 10750
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 8444
+    },
+    {
+      "source": "github_search",
+      "title": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "score": 7847
+    },
+    {
+      "source": "github_search",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 7603
+    },
+    {
+      "source": "github_search",
+      "title": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "score": 6971
+    },
+    {
+      "source": "github_search",
+      "title": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "score": 5587
+    },
+    {
+      "source": "github_search",
+      "title": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "score": 5002
+    },
+    {
+      "source": "github_search",
+      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "score": 3431
+    },
+    {
+      "source": "github_search",
+      "title": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "score": 3364
+    }
+  ]
+}
