@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-23T11:48:37.244Z",
+  "updatedAt": "2026-12-23T14:57:34.568Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Cutting-Edge Security Features",
-  "summary": "Integrate real-time threat intelligence from freefall to detect potential vulnerabilities, incorporate AI-driven risk assessments similar to rattle for enhanced security, and leverage binding.gyp command expansion checks to prevent malicious code execution.",
+  "headline": "Enhancing ClearInstall with Public Trend Signals",
+  "summary": "By integrating public trend signals, ClearInstall can improve its security and user experience. This will help users make informed decisions about package installations before running them locally.",
   "actions": [
-    "Integrate walidboulanouar/freefall's real-time threat intelligence API to scan npm/PyPI packages for known vulnerabilities before installation.",
-    "Implement AI-driven risk assessments using anthropics/rattle to analyze package dependencies and identify potential security risks proactively.",
-    "Enhance the binding.gyp command expansion feature to detect and prevent malicious code execution, ensuring a secure install surface."
+    "[object Object]",
+    "[object Object]",
+    "[object Object]"
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 41021
+      "score": 41221
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 31968
+      "score": 32100
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 22919
+      "score": 23136
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 10827
+      "score": 10881
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 8472
+      "score": 8488
     },
     {
       "source": "github_search",
       "title": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "score": 7864
+      "score": 7877
     }
   ]
 }
