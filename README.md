@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Cutting-Edge Features
+**Latest:** Enhance ClearInstall with Cutting-Edge Security Features
 
-Integrate real-time dependency analysis tools to improve risk assessment, incorporate AI-driven security checks for npm and PyPI packages, and streamline the user interface for better accessibility.
+Integrate real-time threat intelligence from freefall and rattle to detect potential vulnerabilities. Incorporate module dependency analysis from mitnc to ensure secure package installations. Implement a risk assessment framework based on NoModem’s principles to prevent malicious code execution during installation.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
