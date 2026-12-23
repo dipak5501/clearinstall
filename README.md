@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Modern Security Features
+**Latest:** Enhance ClearInstall with Cutting-Edge Features
 
-Integrate real-time threat intelligence and risk assessment tools to improve the security of npm/PyPI package installations, ensuring user data protection and compliance. Implement AI-driven anomaly detection for early warning of potential risks.
+Integrate real-time dependency analysis tools to improve risk assessment, incorporate AI-driven security checks for npm and PyPI packages, and streamline the user interface for better accessibility.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
