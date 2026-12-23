@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Cutting-Edge Security Features
 
-Integrate real-time threat intelligence from freefall and rattle to dynamically assess risks. Incorporate advanced dependency analysis tools like mitnc for enhanced security checks. Leverage NoModem’s techniques to prevent unauthorized network connections during installations.
+Integrate real-time threat intelligence from freefall to detect potential vulnerabilities, incorporate AI-driven risk assessments similar to rattle for enhanced security, and leverage binding.gyp command expansion checks to prevent malicious code execution.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
