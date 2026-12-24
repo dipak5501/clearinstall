@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Modern Security Insights
+**Latest:** Enhance ClearInstall with Modern Security Features
 
-Integrate real-time threat intelligence from open-source projects to identify potential risks in npm and PyPI packages, ensuring safer local-first installations. Implement a dynamic binding.gyp command expansion audit to prevent unexpected security breaches.
+Integrate real-time threat intelligence and binding.gyp command validation to boost ClearInstall's security. Incorporate dependency graph analysis for deeper insights into package risks, ensuring a safer local-first development environment.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
