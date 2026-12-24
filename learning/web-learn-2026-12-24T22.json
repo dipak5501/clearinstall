@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-24T22:19:54.682Z",
+  "featureId": "web-learn-2026-12-24T22",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Modern Security Insights",
+    "summary": "Integrate real-time threat intelligence from freefall and rattle to detect potential vulnerabilities in dependencies. Leverage mitnc for more accurate dependency resolution and blood for enhanced risk assessment.",
+    "actions": [
+      "Integrate walidboulanouar/freefall to monitor and alert on emerging security threats related to npm packages before installation.",
+      "Utilize anthropics/rattle to analyze package interactions and command expansions in binding.gyp files, ensuring no hidden risks are overlooked during installati",
+      "Implement the risk assessment capabilities of anomalyco/blood to provide a comprehensive view of potential vulnerabilities across all dependencies, including th"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 42639
+    },
+    {
+      "source": "github_search",
+      "title": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 32916
+    },
+    {
+      "source": "github_search",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 24065
+    },
+    {
+      "source": "github_search",
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "score": 11281
+    },
+    {
+      "source": "github_search",
+      "title": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "score": 9560
+    },
+    {
+      "source": "github_search",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 8124
+    },
+    {
+      "source": "github_search",
+      "title": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "score": 8013
+    },
+    {
+      "source": "github_search",
+      "title": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "score": 7561
+    },
+    {
+      "source": "github_search",
+      "title": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "score": 6114
+    },
+    {
+      "source": "github_search",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "score": 4192
+    },
+    {
+      "source": "github_search",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "score": 3814
+    },
+    {
+      "source": "github_search",
+      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "score": 3647
+    }
+  ]
+}

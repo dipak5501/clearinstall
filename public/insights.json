@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-24T19:11:45.748Z",
+  "updatedAt": "2026-12-24T22:19:54.682Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Modern Security Features",
-  "summary": "Integrate real-time threat intelligence and binding.gyp command validation to boost ClearInstall's security. Incorporate dependency graph analysis for deeper insights into package risks, ensuring a safer local-first development environment.",
+  "headline": "Enhance ClearInstall with Modern Security Insights",
+  "summary": "Integrate real-time threat intelligence from freefall and rattle to detect potential vulnerabilities in dependencies. Leverage mitnc for more accurate dependency resolution and blood for enhanced risk assessment.",
   "actions": [
-    "[object Object]",
-    "[object Object]",
-    "[object Object]"
+    "Integrate walidboulanouar/freefall to monitor and alert on emerging security threats related to npm packages before installation.",
+    "Utilize anthropics/rattle to analyze package interactions and command expansions in binding.gyp files, ensuring no hidden risks are overlooked during installati",
+    "Implement the risk assessment capabilities of anomalyco/blood to provide a comprehensive view of potential vulnerabilities across all dependencies, including th"
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 42564
+      "score": 42639
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 32869
+      "score": 32916
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 24024
+      "score": 24065
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 11244
+      "score": 11281
     },
     {
       "source": "github_search",
       "title": "anomalyco/blood",
       "url": "https://github.com/anomalyco/blood",
-      "score": 9313
+      "score": 9560
     },
     {
       "source": "github_search",
       "title": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 8095
+      "score": 8124
     }
   ]
 }
