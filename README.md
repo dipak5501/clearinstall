@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Modern Security Insights
 
-Integrate real-time threat intelligence to detect potential vulnerabilities in dependencies, improve user interface for better risk visualization, and implement automated binding.gyp command checks to prevent execution of malicious code.
+Integrate real-time threat intelligence from freefall and rattle to provide up-to-date security assessments. Leverage mitnc for improved dependency management strategies, ensuring safer installations. Incorporate NoModem’s insights to prevent modem-based attacks during the installation process.
 
 See `learning/LATEST.json` and `public/insights.json`.
 

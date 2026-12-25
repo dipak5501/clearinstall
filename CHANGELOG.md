@@ -8955,3 +8955,21 @@ Signals:
 - the-shop/mitnc
 - jonathanmuller/NoModem
 - anomalyco/blood
+
+## 2026-12-25 — web-learn-2026-12-25T07
+
+Enhance ClearInstall with Modern Security Insights
+
+Integrate real-time threat intelligence from freefall and rattle to provide up-to-date security assessments. Leverage mitnc for improved dependency management strategies, ensuring safer installations. Incorporate NoModem’s insights to prevent modem-based attacks during the installation process.
+
+Suggested actions:
+- Integrate freefall's real-time vulnerability scanning capabilities into ClearInstall to detect potential risks in npm and PyPI packages before installation.
+- Use rattle's machine learning models to analyze dependency graphs, identifying complex or risky dependencies that could pose security threats.
+- Implement mitnc’s best practices for managing local-first lockfiles, ensuring that all installed packages are secure and up-to-date.
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- anomalyco/blood
