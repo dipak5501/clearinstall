@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-25T23:25:30.617Z",
+  "featureId": "web-learn-2026-12-25T23",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhancing ClearInstall with Public Trend Signals",
+    "summary": "By integrating features from popular projects like freefall and rattle, ClearInstall can improve its lockfile auditing capabilities and enhance user experience. This will make it more robust in handling complex dependencies and providing real-time risk assessments.",
+    "actions": [
+      "Integrate dependency graph analysis similar to freefall for deeper insights into package interactions and potential security risks.",
+      "Implement real-time risk notifications, inspired by rattle’s approach, to alert users of vulnerabilities or potential issues during the install process.",
+      "Enhance command expansion handling with techniques from projects like NoModem and blood to ensure all dependencies are correctly identified and managed."
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 43626
+    },
+    {
+      "source": "github_search",
+      "title": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 33250
+    },
+    {
+      "source": "github_search",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 24689
+    },
+    {
+      "source": "github_search",
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "score": 11664
+    },
+    {
+      "source": "github_search",
+      "title": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "score": 11556
+    },
+    {
+      "source": "github_search",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 8502
+    },
+    {
+      "source": "github_search",
+      "title": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "score": 7809
+    },
+    {
+      "source": "github_search",
+      "title": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "score": 6355
+    },
+    {
+      "source": "github_search",
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "score": 4789
+    },
+    {
+      "source": "github_search",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "score": 4605
+    },
+    {
+      "source": "github_search",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "score": 4070
+    },
+    {
+      "source": "github_search",
+      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "score": 3799
+    }
+  ]
+}
