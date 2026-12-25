@@ -1,88 +1,88 @@
 {
-  "at": "2026-12-24T22:19:54.682Z",
-  "featureId": "web-learn-2026-12-24T22",
+  "at": "2026-12-25T01:28:40.291Z",
+  "featureId": "web-learn-2026-12-25T01",
   "slug": "clearinstall",
   "idea": {
-    "headline": "Enhance ClearInstall with Modern Security Insights",
-    "summary": "Integrate real-time threat intelligence from freefall and rattle to detect potential vulnerabilities in dependencies. Leverage mitnc for more accurate dependency resolution and blood for enhanced risk assessment.",
+    "headline": "Enhance ClearInstall Security and Transparency",
+    "summary": "By integrating public trend signals, ClearInstall can improve its security features and user transparency, ensuring users are informed about potential risks before installations. This will enhance the trust of developers and organizations using the tool.",
     "actions": [
-      "Integrate walidboulanouar/freefall to monitor and alert on emerging security threats related to npm packages before installation.",
-      "Utilize anthropics/rattle to analyze package interactions and command expansions in binding.gyp files, ensuring no hidden risks are overlooked during installati",
-      "Implement the risk assessment capabilities of anomalyco/blood to provide a comprehensive view of potential vulnerabilities across all dependencies, including th"
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
     ]
   },
   "signals": [
     {
-      "source": "github_search",
-      "title": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "score": 42639
+      "source": "hackernews",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "score": 1340
     },
     {
-      "source": "github_search",
-      "title": "anthropics/rattle",
-      "url": "https://github.com/anthropics/rattle",
-      "score": 32916
+      "source": "hackernews",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "score": 960
     },
     {
-      "source": "github_search",
-      "title": "the-shop/mitnc",
-      "url": "https://github.com/the-shop/mitnc",
-      "score": 24065
+      "source": "hackernews",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "score": 665
     },
     {
-      "source": "github_search",
-      "title": "jonathanmuller/NoModem",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 11281
+      "source": "hackernews",
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "score": 663
     },
     {
-      "source": "github_search",
-      "title": "anomalyco/blood",
-      "url": "https://github.com/anomalyco/blood",
-      "score": 9560
+      "source": "hackernews",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "score": 406
     },
     {
-      "source": "github_search",
-      "title": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "score": 8124
+      "source": "hackernews",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "score": 286
     },
     {
-      "source": "github_search",
-      "title": "ACE-Music/ACE-Music-V1-Flash",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "score": 8013
+      "source": "hackernews",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "score": 186
     },
     {
-      "source": "github_search",
-      "title": "azakhary/humanoit",
-      "url": "https://github.com/azakhary/humanoit",
-      "score": 7561
+      "source": "hackernews",
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "score": 169
     },
     {
-      "source": "github_search",
-      "title": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "score": 6114
+      "source": "hackernews",
+      "title": "Show HN: Say Sans – see how English sounds",
+      "url": "https://adam.am/saysans/",
+      "score": 156
     },
     {
-      "source": "github_search",
-      "title": "21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "score": 4192
+      "source": "hackernews",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "score": 133
     },
     {
-      "source": "github_search",
-      "title": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "score": 3814
+      "source": "hackernews",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "score": 118
     },
     {
-      "source": "github_search",
-      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "score": 3647
+      "source": "hackernews",
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "score": 118
     }
   ]
 }
