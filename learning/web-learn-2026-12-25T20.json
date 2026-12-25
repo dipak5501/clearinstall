@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-25T20:17:36.982Z",
+  "featureId": "web-learn-2026-12-25T20",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Public Trend Signals",
+    "summary": "Integrate real-time dependency analysis and security checks to improve the visibility of npm/PyPI package risks. Leverage machine learning for predictive insights on potential issues during installation, ensuring a safer development environment.",
+    "actions": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 43562
+    },
+    {
+      "source": "github_search",
+      "title": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 33225
+    },
+    {
+      "source": "github_search",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 24664
+    },
+    {
+      "source": "github_search",
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "score": 11618
+    },
+    {
+      "source": "github_search",
+      "title": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "score": 11306
+    },
+    {
+      "source": "github_search",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 8473
+    },
+    {
+      "source": "github_search",
+      "title": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "score": 7779
+    },
+    {
+      "source": "github_search",
+      "title": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "score": 6337
+    },
+    {
+      "source": "github_search",
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "score": 4692
+    },
+    {
+      "source": "github_search",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "score": 4551
+    },
+    {
+      "source": "github_search",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "score": 4050
+    },
+    {
+      "source": "github_search",
+      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "score": 3797
+    }
+  ]
+}
