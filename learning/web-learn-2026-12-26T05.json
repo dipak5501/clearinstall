@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-26T05:41:41.890Z",
+  "featureId": "web-learn-2026-12-26T05",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Modern Security Features",
+    "summary": "Integrate real-time threat intelligence and binding.gyp command validation to bolster ClearInstall's risk assessment capabilities, ensuring safer local-first installations. Update the user interface for better accessibility and ease of use.",
+    "actions": [
+      "Implement a real-time threat intelligence API to scan package dependencies against known vulnerabilities before installation.",
+      "Add a feature to validate `binding.gyp` commands to prevent execution of malicious code during npm/PyPI installs.",
+      "Redesign the user interface to provide clearer, more actionable insights and warnings about potential risks."
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 43808
+    },
+    {
+      "source": "github_search",
+      "title": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 33311
+    },
+    {
+      "source": "github_search",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 24808
+    },
+    {
+      "source": "github_search",
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "score": 11722
+    },
+    {
+      "source": "github_search",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 8580
+    },
+    {
+      "source": "github_search",
+      "title": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "score": 7864
+    },
+    {
+      "source": "github_search",
+      "title": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "score": 6388
+    },
+    {
+      "source": "github_search",
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "score": 5293
+    },
+    {
+      "source": "github_search",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "score": 4731
+    },
+    {
+      "source": "github_search",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "score": 4139
+    },
+    {
+      "source": "github_search",
+      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "score": 3818
+    },
+    {
+      "source": "github_search",
+      "title": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "score": 3389
+    }
+  ]
+}

@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Modern Security Features
 
-Integrate real-time threat intelligence to detect vulnerabilities, update the UI for better user experience, and implement a feature to automatically back up lockfiles before modifications are made.
+Integrate real-time threat intelligence and binding.gyp command validation to bolster ClearInstall's risk assessment capabilities, ensuring safer local-first installations. Update the user interface for better accessibility and ease of use.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
