@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhancing ClearInstall with Public Trend Signals
+**Latest:** Enhance ClearInstall with Modern Security Features
 
-By integrating features from popular projects like freefall and rattle, ClearInstall can improve its lockfile auditing capabilities and enhance user experience. This will make it more robust in handling complex dependencies and providing real-time risk assessments.
+Integrate real-time threat intelligence to detect vulnerabilities, update the UI for better user experience, and implement a feature to automatically back up lockfiles before modifications are made.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
