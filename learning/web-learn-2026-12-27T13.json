@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-27T13:01:00.377Z",
+  "featureId": "web-learn-2026-12-27T13",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Modern Security Features",
+    "summary": "Integrate real-time threat intelligence from freefall to detect potential vulnerabilities, incorporate dependency analysis tools like rattle for comprehensive risk assessment, and ensure compliance with best practices through mitnc's guidelines.",
+    "actions": [
+      "Integrate walidboulanouar/freefall to monitor and alert on emerging security threats in dependencies before installation.",
+      "Use anthropics/rattle to perform dynamic analysis of package contents and detect any suspicious or malicious code during the install process.",
+      "Adopt the best practices outlined by the Shop MIT NC (mitnc) project to ensure ClearInstall adheres to industry standards for secure software development."
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 45007
+    },
+    {
+      "source": "github_search",
+      "title": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 33679
+    },
+    {
+      "source": "github_search",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 25381
+    },
+    {
+      "source": "github_search",
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "score": 11997
+    },
+    {
+      "source": "github_search",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 9042
+    },
+    {
+      "source": "github_search",
+      "title": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "score": 8149
+    },
+    {
+      "source": "github_search",
+      "title": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "score": 7542
+    },
+    {
+      "source": "github_search",
+      "title": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "score": 6613
+    },
+    {
+      "source": "github_search",
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "score": 6529
+    },
+    {
+      "source": "github_search",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "score": 5192
+    },
+    {
+      "source": "github_search",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "score": 4330
+    },
+    {
+      "source": "github_search",
+      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "score": 4025
+    }
+  ]
+}
