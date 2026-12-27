@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Modern Security Features
+**Latest:** Enhance ClearInstall with Modern Security Insights
 
-Integrate real-time threat intelligence from freefall and rattle to detect potential vulnerabilities in dependencies. Implement dependency graph visualization using mitnc for better understanding of package interactions. Ensure compliance with emerging security standards through NoModem's automated checks.
+Integrate real-time threat intelligence and dependency analysis to improve ClearInstall's risk assessment capabilities. Leverage machine learning models for predictive security insights, ensuring users are informed about potential vulnerabilities before installation.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
