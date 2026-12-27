@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Modern Security Features
 
-Integrate real-time threat intelligence and dependency analysis to improve ClearInstall's risk assessment capabilities. Implement a user-friendly interface for better accessibility and usability. Incorporate machine learning models to predict potential vulnerabilities in package dependencies.
+Integrate real-time security checks and advanced dependency analysis to protect against emerging threats, ensuring user safety during package installations. Implement machine learning models for predictive risk assessment of dependencies.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
