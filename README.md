@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Modern Security Features
 
-Integrate real-time security checks and vulnerability assessments to ensure that the latest threat intelligence is applied during npm/PyPI package installations. Implement a user-friendly interface for binding.gyp command expansion visibility, making it easier for developers to manage their dependencies securely.
+Integrate real-time threat intelligence feeds to detect potential vulnerabilities, implement a more robust command expansion mechanism to prevent malicious code execution, and introduce user feedback mechanisms for quicker issue resolution.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
