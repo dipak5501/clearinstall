@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Modern Security Features
 
-Integrate real-time threat intelligence from freefall to detect potential vulnerabilities, incorporate dependency analysis tools like rattle for comprehensive risk assessment, and ensure compliance with best practices through mitnc's guidelines.
+Integrate real-time threat intelligence from open-source projects to improve risk detection, and add support for additional package managers like PyPI. Implement user-friendly alerts for potential vulnerabilities during the install process.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
