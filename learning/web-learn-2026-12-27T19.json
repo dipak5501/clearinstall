@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-27T19:17:13.722Z",
+  "featureId": "web-learn-2026-12-27T19",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Modern Security Features",
+    "summary": "Integrate real-time threat intelligence from freefall and rattle to detect potential vulnerabilities in dependencies. Implement dependency graph visualization using mitnc for better understanding of package interactions. Ensure compliance with emerging security standards through NoModem's automated checks.",
+    "actions": [
+      "Integrate freefall’s real-time vulnerability scanning to identify and warn about known issues before installation.",
+      "Use anthropics/rattle for dynamic analysis of dependencies, ensuring that newly introduced modules do not pose unexpected risks.",
+      "Implement dependency graph visualization based on the mitnc project to help users understand the impact of each package on their local-first setup."
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 45258
+    },
+    {
+      "source": "github_search",
+      "title": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 33759
+    },
+    {
+      "source": "github_search",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 25459
+    },
+    {
+      "source": "github_search",
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "score": 12045
+    },
+    {
+      "source": "github_search",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 9133
+    },
+    {
+      "source": "github_search",
+      "title": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "score": 8349
+    },
+    {
+      "source": "github_search",
+      "title": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "score": 8215
+    },
+    {
+      "source": "github_search",
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "score": 6775
+    },
+    {
+      "source": "github_search",
+      "title": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "score": 6658
+    },
+    {
+      "source": "github_search",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "score": 5381
+    },
+    {
+      "source": "github_search",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "score": 4375
+    },
+    {
+      "source": "github_search",
+      "title": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "score": 4258
+    }
+  ]
+}

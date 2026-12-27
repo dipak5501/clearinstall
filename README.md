@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Modern Security Features
 
-Integrate real-time threat intelligence from open-source projects to improve risk detection, and add support for additional package managers like PyPI. Implement user-friendly alerts for potential vulnerabilities during the install process.
+Integrate real-time threat intelligence from freefall and rattle to detect potential vulnerabilities in dependencies. Implement dependency graph visualization using mitnc for better understanding of package interactions. Ensure compliance with emerging security standards through NoModem's automated checks.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
