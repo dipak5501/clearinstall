@@ -9441,3 +9441,21 @@ Signals:
 - the-shop/mitnc
 - jonathanmuller/NoModem
 - fursonek/smooth
+
+## 2026-12-28 — web-learn-2026-12-28T20
+
+Enhance ClearInstall with Modern Security Features
+
+Integrate real-time threat intelligence from freefall and rattle to identify potential risks in npm/PyPI packages. Incorporate machine learning models from mitnc for more accurate risk assessments, and leverage NoModem’s techniques to prevent unauthorized access during installation.
+
+Suggested actions:
+- Implement a real-time threat detection system using the freefall project's API to warn users about known vulnerabilities before installation.
+- Integrate machine learning algorithms from the mitnc project to enhance the accuracy of package risk assessments, providing more detailed and actionable insight
+- Adopt NoModem’s techniques to secure the installation process, ensuring that no unauthorized commands are executed during npm/PyPI installations.
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- fursonek/smooth

@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Modern Security Features
 
-Integrate real-time threat intelligence from freefall to detect potential vulnerabilities in npm and PyPI packages. Incorporate dependency graph analysis similar to rattle for deeper insights into package dependencies. Implement dynamic risk assessment based on the latest security trends, ensuring users are always informed of the risks associated with their install commands.
+Integrate real-time threat intelligence from freefall and rattle to identify potential risks in npm/PyPI packages. Incorporate machine learning models from mitnc for more accurate risk assessments, and leverage NoModem’s techniques to prevent unauthorized access during installation.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
