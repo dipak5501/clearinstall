@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Modern Security Features
+**Latest:** Enhance ClearInstall with Real-Time Dependency Analysis
 
-Integrate real-time threat intelligence to detect potential vulnerabilities, implement multi-factor authentication for secure access, and introduce automated dependency updates to ensure the app stays current against emerging threats.
+Integrate real-time dependency analysis to provide immediate visibility into potential risks during npm/PyPI installations, including binding.gyp command expansions. Leverage machine learning models for predictive insights and improve user experience through a more intuitive interface.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
