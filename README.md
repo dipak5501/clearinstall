@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Real-Time Dependency Analysis
+**Latest:** Enhance ClearInstall with Modern Security Features
 
-Integrate real-time dependency analysis to provide immediate visibility into potential risks during npm/PyPI installations, including binding.gyp command expansions. Leverage machine learning models for predictive insights and improve user experience through a more intuitive interface.
+Integrate real-time threat intelligence from freefall to detect potential vulnerabilities in npm and PyPI packages. Incorporate dependency graph analysis similar to rattle for deeper insights into package dependencies. Implement dynamic risk assessment based on the latest security trends, ensuring users are always informed of the risks associated with their install commands.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
