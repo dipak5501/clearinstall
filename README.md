@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Modern Security Features
 
-Integrate real-time threat intelligence to detect potential vulnerabilities, add support for dynamic dependency checks, and implement a user-friendly interface for risk assessment.
+Integrate real-time threat intelligence to detect potential vulnerabilities, implement multi-factor authentication for secure access, and introduce automated dependency updates to ensure the app stays current against emerging threats.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
