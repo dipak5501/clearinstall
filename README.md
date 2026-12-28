@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Modern Security Insights
+**Latest:** Enhance ClearInstall with Modern Security Features
 
-Integrate real-time threat intelligence and dependency analysis to improve ClearInstall's risk assessment capabilities. Leverage machine learning models for predictive security insights, ensuring users are informed about potential vulnerabilities before installation.
+Integrate real-time threat detection and binding.gyp command validation to boost security, and add a user-friendly interface for better accessibility.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
