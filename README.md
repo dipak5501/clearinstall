@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Modern Security Features
 
-Integrate real-time threat intelligence from freefall and rattle to identify potential risks in npm/PyPI packages. Incorporate machine learning models from mitnc for more accurate risk assessments, and leverage NoModem’s techniques to prevent unauthorized access during installation.
+Integrate real-time threat intelligence to detect potential vulnerabilities in npm and PyPI packages. Implement a user-friendly interface for reviewing binding.gyp command expansions. Automate the generation of local-first lockfiles for enhanced security.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
