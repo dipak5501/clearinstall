@@ -9477,3 +9477,21 @@ Signals:
 - the-shop/mitnc
 - jonathanmuller/NoModem
 - fursonek/smooth
+
+## 2026-12-29 — web-learn-2026-12-29T02
+
+Enhancing ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can improve its lockfile and install-surface auditing capabilities to better detect potential risks associated with npm/PyPI packages. This will help users make informed decisions before running installations.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- fursonek/smooth
+- yetone/alma

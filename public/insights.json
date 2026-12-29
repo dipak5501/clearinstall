@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T23:28:42.008Z",
+  "updatedAt": "2026-12-29T02:36:50.468Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Modern Security Features",
-  "summary": "Integrate real-time threat intelligence to detect potential vulnerabilities in npm and PyPI packages. Implement a user-friendly interface for reviewing binding.gyp command expansions. Automate the generation of local-first lockfiles for enhanced security.",
+  "headline": "Enhancing ClearInstall with Public Trend Signals",
+  "summary": "By integrating public trend signals, ClearInstall can improve its lockfile and install-surface auditing capabilities to better detect potential risks associated with npm/PyPI packages. This will help users make informed decisions before running installations.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -11,39 +11,39 @@
   "signals": [
     {
       "source": "github_search",
-      "title": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "score": 46260
-    },
-    {
-      "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 34105
+      "score": 34137
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 25818
+      "score": 25855
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 12230
+      "score": 12248
     },
     {
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 10595
+      "score": 10772
     },
     {
       "source": "github_search",
-      "title": "azakhary/humanoit",
-      "url": "https://github.com/azakhary/humanoit",
-      "score": 8563
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "score": 7719
+    },
+    {
+      "source": "github_search",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "score": 6111
     }
   ]
 }

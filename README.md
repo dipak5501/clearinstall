@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Modern Security Features
+**Latest:** Enhancing ClearInstall with Public Trend Signals
 
-Integrate real-time threat intelligence to detect potential vulnerabilities in npm and PyPI packages. Implement a user-friendly interface for reviewing binding.gyp command expansions. Automate the generation of local-first lockfiles for enhanced security.
+By integrating public trend signals, ClearInstall can improve its lockfile and install-surface auditing capabilities to better detect potential risks associated with npm/PyPI packages. This will help users make informed decisions before running installations.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
