@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-29T15:10:18.285Z",
+  "updatedAt": "2026-12-29T18:18:29.105Z",
   "app": "ClearInstall",
-  "headline": "Enhance ClearInstall with Public Trend Signals",
-  "summary": "Integrate real-time dependency analysis and security checks to improve ClearInstall's risk assessment capabilities, ensuring users are aware of potential vulnerabilities before installation. Leverage machine learning models for predictive analytics to suggest safer dependencies.",
+  "headline": "Enhancing ClearInstall with Trend Signals",
+  "summary": "By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help users make informed decisions about package installations before running them locally.",
   "actions": [
-    "Implement real-time dependency analysis by integrating with the anthropics/rattle project to scan for known vulnerabilities and provide immediate feedback durin",
-    "Utilize the TheShop/MITNC framework to enhance the security of package installations, specifically focusing on binding.gyp command expansion risks and providing",
-    "Integrate machine learning models from AnomalyCo/Bloodshot to predict potential future vulnerabilities based on historical data, allowing ClearInstall to proact"
+    "[object Object]",
+    "[object Object]",
+    "[object Object]"
   ],
   "signals": [
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 34265
+      "score": 34306
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 26036
+      "score": 26072
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 12308
+      "score": 12328
     },
     {
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 11644
+      "score": 11824
     },
     {
       "source": "github_search",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "score": 7988
+      "score": 8018
     },
     {
       "source": "github_search",
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "score": 6508
+      "score": 6649
     }
   ]
 }
