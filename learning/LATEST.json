@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-29T02:36:50.468Z",
-  "featureId": "web-learn-2026-12-29T02",
+  "at": "2026-12-29T05:44:57.500Z",
+  "featureId": "web-learn-2026-12-29T05",
   "slug": "clearinstall",
   "idea": {
     "headline": "Enhancing ClearInstall with Public Trend Signals",
-    "summary": "By integrating public trend signals, ClearInstall can improve its lockfile and install-surface auditing capabilities to better detect potential risks associated with npm/PyPI packages. This will help users make informed decisions before running installations.",
+    "summary": "By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI package installations. This will ensure a safer and more secure installation process for users.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 34137
+      "score": 34161
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 25855
+      "score": 25887
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 12248
+      "score": 12264
     },
     {
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 10772
+      "score": 10962
     },
     {
       "source": "github_search",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "score": 7719
+      "score": 7801
     },
     {
       "source": "github_search",
       "title": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "score": 6111
+      "score": 6143
     },
     {
       "source": "github_search",
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "score": 5992
+      "score": 6129
     },
     {
       "source": "github_search",
       "title": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "score": 4621
+      "score": 4654
     },
     {
       "source": "github_search",
       "title": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "score": 4311
+      "score": 4406
     },
     {
       "source": "github_search",
       "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "score": 4197
+      "score": 4208
     },
     {
       "source": "github_search",
       "title": "PycKamil/skyfall",
       "url": "https://github.com/PycKamil/skyfall",
-      "score": 3273
+      "score": 3280
     },
     {
       "source": "github_search",
       "title": "emberian/swarmholler",
       "url": "https://github.com/emberian/swarmholler",
-      "score": 3006
+      "score": 3013
     }
   ]
 }

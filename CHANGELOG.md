@@ -9495,3 +9495,21 @@ Signals:
 - jonathanmuller/NoModem
 - fursonek/smooth
 - yetone/alma
+
+## 2026-12-29 — web-learn-2026-12-29T05
+
+Enhancing ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI package installations. This will ensure a safer and more secure installation process for users.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- fursonek/smooth
+- yetone/alma
