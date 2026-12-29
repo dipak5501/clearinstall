@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29T18:18:29.105Z",
+  "updatedAt": "2026-12-29T21:26:25.594Z",
   "app": "ClearInstall",
-  "headline": "Enhancing ClearInstall with Trend Signals",
-  "summary": "By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help users make informed decisions about package installations before running them locally.",
+  "headline": "Enhance ClearInstall with Modern Security Features",
+  "summary": "Integrate real-time threat intelligence and binding.gyp command validation to improve ClearInstall's risk assessment capabilities. Enhance user interface for better accessibility and usability, ensuring a seamless experience during package installations.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 34306
+      "score": 34335
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 26072
+      "score": 26092
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 12328
+      "score": 12338
     },
     {
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 11824
+      "score": 11938
     },
     {
       "source": "github_search",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "score": 8018
+      "score": 8027
     },
     {
       "source": "github_search",
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "score": 6649
+      "score": 6774
     }
   ]
 }
