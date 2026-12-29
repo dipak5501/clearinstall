@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Real-Time Dependency Risk Assessment
+**Latest:** Enhance ClearInstall with Public Trend Signals
 
-Integrate real-time dependency risk assessment into ClearInstall to provide users with up-to-date security and compatibility information. Leverage machine learning models to predict potential issues before installation, ensuring a safer development environment.
+Integrate real-time dependency analysis and security checks to improve ClearInstall's risk assessment capabilities, ensuring users are aware of potential vulnerabilities before installation. Leverage machine learning models for predictive analytics to suggest safer dependencies.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
