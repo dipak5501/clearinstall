@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-30T13:09:31.829Z",
+  "featureId": "web-learn-2026-12-30T13",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhancing ClearInstall with Real-Time Risk Assessment",
+    "summary": "By integrating public trend signals, ClearInstall can now offer real-time risk assessments for npm and PyPI packages, including potential binding.gyp command expansions. This will help users make informed decisions before running installations.",
+    "actions": [
+      "Integrate real-time package vulnerability checks using the latest trending repositories like anthropics/rattle and yetone/alma to provide up-to-date security in",
+      "Implement a risk assessment engine that analyzes package dependencies and potential binding.gyp command expansions, leveraging techniques from fursonek/smooth f",
+      "Utilize public trend signals such as 21ar/open-ui to monitor and alert users about emerging risks in the npm/PyPI ecosystem, ensuring they are always aware of p"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 34489
+    },
+    {
+      "source": "github_search",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 26242
+    },
+    {
+      "source": "github_search",
+      "title": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "score": 12787
+    },
+    {
+      "source": "github_search",
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "score": 12401
+    },
+    {
+      "source": "github_search",
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "score": 8202
+    },
+    {
+      "source": "github_search",
+      "title": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "score": 7340
+    },
+    {
+      "source": "github_search",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "score": 6514
+    },
+    {
+      "source": "github_search",
+      "title": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "score": 5245
+    },
+    {
+      "source": "github_search",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "score": 5114
+    },
+    {
+      "source": "github_search",
+      "title": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "score": 3379
+    },
+    {
+      "source": "github_search",
+      "title": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "score": 3277
+    },
+    {
+      "source": "github_search",
+      "title": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "score": 3189
+    }
+  ]
+}
