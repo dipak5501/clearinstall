@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-31T04:50:50.987Z",
+  "featureId": "web-learn-2026-12-31T04",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhancing ClearInstall with Public Trend Signals",
+    "summary": "By integrating public trend signals, ClearInstall can improve its risk assessment capabilities and user experience. This will help users make informed decisions about package installations before running them, ensuring a safer local-first development environment.",
+    "actions": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 26435
+    },
+    {
+      "source": "github_search",
+      "title": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "score": 13413
+    },
+    {
+      "source": "github_search",
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "score": 8322
+    },
+    {
+      "source": "github_search",
+      "title": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "score": 7851
+    },
+    {
+      "source": "github_search",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "score": 6728
+    },
+    {
+      "source": "github_search",
+      "title": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "score": 5598
+    },
+    {
+      "source": "github_search",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "score": 5278
+    },
+    {
+      "source": "github_search",
+      "title": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "score": 3834
+    },
+    {
+      "source": "github_search",
+      "title": "Taichu-AI/ZDTaichu5.1-4B",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "score": 3523
+    },
+    {
+      "source": "github_search",
+      "title": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "score": 3511
+    },
+    {
+      "source": "github_search",
+      "title": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "score": 3417
+    },
+    {
+      "source": "github_search",
+      "title": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "score": 3417
+    }
+  ]
+}
