@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-31T11:07:46.065Z",
+  "featureId": "web-learn-2026-12-31T11",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Modern Security Insights",
+    "summary": "Integrate real-time security checks and vulnerability assessments into ClearInstall to ensure that local-first installations are not only efficient but also secure. Leverage trending security tools to provide up-to-date insights on package risks before installation.",
+    "actions": [
+      "Implement a real-time security scan feature using the (26537) mitnc project for npm/PyPI packages, ensuring all dependencies are free from known vulnerabilities",
+      "Integrate (13792) smooth's binding.gyp command expansion monitoring to detect and alert users of potential security risks associated with native module installa",
+      "Utilize (8041) bloodshot's anomaly detection capabilities to proactively identify unusual package behaviors that could indicate malicious activity during the in"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 26537
+    },
+    {
+      "source": "github_search",
+      "title": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "score": 13792
+    },
+    {
+      "source": "github_search",
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "score": 8398
+    },
+    {
+      "source": "github_search",
+      "title": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "score": 8041
+    },
+    {
+      "source": "github_search",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "score": 6806
+    },
+    {
+      "source": "github_search",
+      "title": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "score": 5716
+    },
+    {
+      "source": "github_search",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "score": 5354
+    },
+    {
+      "source": "github_search",
+      "title": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "score": 4071
+    },
+    {
+      "source": "github_search",
+      "title": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "score": 3797
+    },
+    {
+      "source": "github_search",
+      "title": "Taichu-AI/ZDTaichu5.1-4B",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "score": 3523
+    },
+    {
+      "source": "github_search",
+      "title": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "score": 3483
+    },
+    {
+      "source": "github_search",
+      "title": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "score": 3429
+    }
+  ]
+}
