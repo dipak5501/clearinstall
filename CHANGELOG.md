@@ -9855,3 +9855,21 @@ Signals:
 - yetone/alma
 - anomalyco/bloodshot
 - 21ar/open-ui
+
+## 2026-12-31 — web-learn-2026-12-31T20
+
+Enhance ClearInstall with Public Trend Signals
+
+By integrating public trend signals, ClearInstall can better identify and mitigate risks associated with npm/PyPI packages. This will improve user trust and security during the installation process.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- the-shop/mitnc
+- fursonek/smooth
+- yetone/alma
+- anomalyco/bloodshot
+- 21ar/open-ui
