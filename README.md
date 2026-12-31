@@ -54,7 +54,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance ClearInstall with Modern Security Insights
 
-Integrate real-time security checks and vulnerability assessments into ClearInstall to ensure that local-first installations are not only efficient but also secure. Leverage trending security tools to provide up-to-date insights on package risks before installation.
+Integrate real-time security updates and vulnerability assessments to ensure that all dependencies are free from known risks. Implement a user-friendly interface for visualizing potential issues before installation, enhancing the overall security posture of the application.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
