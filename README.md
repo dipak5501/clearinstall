@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhancing ClearInstall with Modern Security Features
+**Latest:** Enhance ClearInstall with Public Trend Signals
 
-Integrate real-time threat intelligence to detect potential vulnerabilities, enhance user interface for better accessibility, and implement automated dependency checks to ensure secure installations.
+Integrate real-time dependency analysis and security checks to improve ClearInstall's risk assessment capabilities, ensuring users are informed about potential vulnerabilities before installation. Implement a user-friendly interface for better accessibility and ease of use.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
