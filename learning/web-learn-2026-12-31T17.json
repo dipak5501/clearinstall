@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-31T17:23:47.875Z",
+  "featureId": "web-learn-2026-12-31T17",
+  "slug": "clearinstall",
+  "idea": {
+    "headline": "Enhance ClearInstall with Trend Signals",
+    "summary": "Integrate real-time dependency analysis and risk assessment tools to improve ClearInstall’s ability to detect potential issues before installation, ensuring a safer local-first development environment.",
+    "actions": [
+      "Implement a dynamic dependency graph that can analyze public repositories like The-Shop/mitnc for similar projects and identify common vulnerabilities or risks ",
+      "Integrate the Smooth library (fursonek/smooth) to optimize performance and reduce installation time, ensuring smoother user experience during the install proces",
+      "Utilize the Alma tool (yetone/alma) to conduct real-time security audits of npm/PyPI packages, particularly focusing on binding.gyp command expansions, to preve"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 26617
+    },
+    {
+      "source": "github_search",
+      "title": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "score": 14081
+    },
+    {
+      "source": "github_search",
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "score": 8456
+    },
+    {
+      "source": "github_search",
+      "title": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "score": 8287
+    },
+    {
+      "source": "github_search",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "score": 6864
+    },
+    {
+      "source": "github_search",
+      "title": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "score": 5810
+    },
+    {
+      "source": "github_search",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "score": 5405
+    },
+    {
+      "source": "github_search",
+      "title": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "score": 4254
+    },
+    {
+      "source": "github_search",
+      "title": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "score": 4100
+    },
+    {
+      "source": "github_search",
+      "title": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "score": 3628
+    },
+    {
+      "source": "github_search",
+      "title": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "score": 3516
+    },
+    {
+      "source": "github_search",
+      "title": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "score": 3436
+    }
+  ]
+}
