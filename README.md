@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Real-Time Dependency Analysis
+**Latest:** Enhance ClearInstall with Real-Time Dependency Risk Alerts
 
-Integrate real-time dependency analysis to detect potential vulnerabilities and improve the accuracy of risk assessments. Incorporate machine learning models for predicting future vulnerabilities in dependencies. Implement a user-friendly interface for easily managing and mitigating identified risks.
+Integrate real-time dependency risk alerts into ClearInstall to provide users with up-to-date security and compatibility information. Improve the user interface for better readability, and add a feature that automatically suggests safer alternatives when risks are detected.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
