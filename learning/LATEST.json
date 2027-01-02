@@ -1,88 +1,88 @@
 {
-  "at": "2027-01-01T21:38:45.217Z",
-  "featureId": "web-learn-2027-01-01T21",
+  "at": "2027-01-02T00:47:07.621Z",
+  "featureId": "web-learn-2027-01-02T00",
   "slug": "clearinstall",
   "idea": {
-    "headline": "Enhance ClearInstall with Real-Time Dependency Risk Analysis",
-    "summary": "Integrate real-time dependency risk analysis tools to provide up-to-date security insights. Incorporate user feedback mechanisms for continuous improvement and community-driven updates. Implement automated testing frameworks to ensure compatibility and reliability.",
+    "headline": "Enhance ClearInstall with Real-Time Dependency Risk Assessment",
+    "summary": "Integrate real-time dependency risk assessment tools to provide up-to-date security insights, expand the audit scope to include more complex package managers like PyPI, and introduce a user-friendly interface for better engagement.",
     "actions": [
-      "Integrate public trend signals from repositories like (26788) the-shop/mitnc to continuously monitor potential vulnerabilities in dependencies.",
-      "Add a feature allowing users to submit feedback directly within ClearInstall, which can be used to prioritize updates and improvements based on user needs.",
-      "Automate testing processes using frameworks such as those found in (5148) DeadInternetStudios/wet-pixels to ensure that all changes are thoroughly tested before"
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
     ]
   },
   "signals": [
     {
       "source": "github_search",
-      "title": "the-shop/mitnc",
-      "url": "https://github.com/the-shop/mitnc",
-      "score": 26788
-    },
-    {
-      "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 15275
+      "score": 15390
     },
     {
       "source": "github_search",
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "score": 9030
+      "score": 9138
     },
     {
       "source": "github_search",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "score": 8598
+      "score": 8604
     },
     {
       "source": "github_search",
       "title": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "score": 7083
+      "score": 7100
     },
     {
       "source": "github_search",
       "title": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "score": 6321
+      "score": 6369
     },
     {
       "source": "github_search",
       "title": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
-      "score": 5262
-    },
-    {
-      "source": "github_search",
-      "title": "everettjf/PocketNT",
-      "url": "https://github.com/everettjf/PocketNT",
-      "score": 5161
+      "score": 5344
     },
     {
       "source": "github_search",
       "title": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "score": 5148
+      "score": 5274
+    },
+    {
+      "source": "github_search",
+      "title": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "score": 5231
     },
     {
       "source": "github_search",
       "title": "LiteLoaderCC/LiteloaderCC",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "score": 3633
+      "score": 3638
     },
     {
       "source": "github_search",
       "title": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
-      "score": 3619
+      "score": 3636
     },
     {
       "source": "github_search",
-      "title": "PycKamil/skyfall",
-      "url": "https://github.com/PycKamil/skyfall",
-      "score": 3471
+      "title": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "score": 3145
+    },
+    {
+      "source": "github_search",
+      "title": "mino-minomushi/NatuPy",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "score": 2498
     }
   ]
 }

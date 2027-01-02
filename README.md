@@ -52,9 +52,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance ClearInstall with Real-Time Dependency Risk Analysis
+**Latest:** Enhance ClearInstall with Real-Time Dependency Risk Assessment
 
-Integrate real-time dependency risk analysis tools to provide up-to-date security insights. Incorporate user feedback mechanisms for continuous improvement and community-driven updates. Implement automated testing frameworks to ensure compatibility and reliability.
+Integrate real-time dependency risk assessment tools to provide up-to-date security insights, expand the audit scope to include more complex package managers like PyPI, and introduce a user-friendly interface for better engagement.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
